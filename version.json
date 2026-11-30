@@ -1,8 +1,8 @@
 {
-  "version": "4.9.30",
+  "version": "4.9.31",
   "zip": "FruitRadar.zip",
-  "sha256": "1ddbd4a2e0b620a4a36e1b1c7866087976c9736f45410d871189dbc039431d4d",
-  "taille": 1570805,
-  "notes": "Grok Bot plus tenace : s'il ne répond pas ou ne lance pas une vidéo, FruitRadar lui renvoie le message de règles ou la scène (2 fois) avant de passer au chat de Grok. Si Grok Bot ne marche vraiment pas, la vidéo continue toute seule par le chat (/video), sans pause : réglage activé par défaut (Réglages → Création). Dans le chat, les clips sont demandés en 720p, et une scène à laquelle Grok répond par du texte sans vidéo est relancée toute seule. Connexions aux sites : une petite case info sur chaque carte, l'abonnement minimum (Claude Pro, ChatGPT Go, Grok Premium, le reste gratuit), et « Crée ton Grok Bot » si ton compte n'en a pas.",
-  "date": "2026-11-28"
+  "sha256": "c4552aea803313c311b189cf2e2a212c5fb1bf45921070ccc5b721b7c9e429a5",
+  "taille": 1577787,
+  "notes": "CapCut : le fondu au noir se pose de nouveau tout seul. CapCut n'affiche plus le petit logo entre deux clips : FruitRadar sélectionne le 1er clip, pose « Black Fade », vérifie que c'est bien lui, puis « Appliquer à tout ». TikTok Studio : une fenêtre de couverture restée ouverte (bouton « Enregistrer » grisé) ne bloque plus l'éditeur : elle est refermée, et les légendes et le son se font quand même. Support : pour signaler un bug, écris juste ce qui s'est passé ; le journal de la vidéo et son diagnostic partent avec ton message.",
+  "date": "2026-11-30"
 }

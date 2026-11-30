@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.30** (28/11/2026)
+Dernière version : **4.9.31** (30/11/2026)
 
-> Grok Bot plus tenace : s'il ne répond pas ou ne lance pas une vidéo, FruitRadar lui renvoie le message de règles ou la scène (2 fois) avant de passer au chat de Grok. Si Grok Bot ne marche vraiment pas, la vidéo continue toute seule par le chat (/video), sans pause : réglage activé par défaut (Réglages → Création). Dans le chat, les clips sont demandés en 720p, et une scène à laquelle Grok répond par du texte sans vidéo est relancée toute seule. Connexions aux sites : une petite case info sur chaque carte, l'abonnement minimum (Claude Pro, ChatGPT Go, Grok Premium, le reste gratuit), et « Crée ton Grok Bot » si ton compte n'en a pas.
+> CapCut : le fondu au noir se pose de nouveau tout seul. CapCut n'affiche plus le petit logo entre deux clips : FruitRadar sélectionne le 1er clip, pose « Black Fade », vérifie que c'est bien lui, puis « Appliquer à tout ». TikTok Studio : une fenêtre de couverture restée ouverte (bouton « Enregistrer » grisé) ne bloque plus l'éditeur : elle est refermée, et les légendes et le son se font quand même. Support : pour signaler un bug, écris juste ce qui s'est passé ; le journal de la vidéo et son diagnostic partent avec ton message.
 
-## [⬇ Télécharger FruitRadar 4.9.30](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.31](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,6 Mo.
 
