@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.32** (01/12/2026)
+Dernière version : **4.9.33** (01/12/2026)
 
-> Grok Bot : FruitRadar ne croit plus à tort que ton Bot n'est pas configuré. La page du Bot met quelques secondes à afficher sa zone d'envoi ; FruitRadar l'attend maintenant (jusqu'à 30 s) et recharge la page une fois avant de passer par le chat de Grok.
+> Grok Bot : une scène à la fois. La scène suivante attend dans la zone de saisie du Bot et part dès que le clip d'avant est téléchargé ; un clip que le Bot refait pour une scène déjà finie n'est plus rangé dans une autre scène (fini, la même scène en double). TikTok Studio : FruitRadar attend que TikTok ait fini de traiter la vidéo (bouton « Monter » grisé) avant les légendes et le son, choisit le français avant de générer les légendes, et met la miniature en dernier, en attendant que sa fenêtre soit prête.
 
-## [⬇ Télécharger FruitRadar 4.9.32](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.33](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,6 Mo.
 
