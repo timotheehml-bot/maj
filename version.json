@@ -1,8 +1,8 @@
 {
-  "version": "4.9.31",
+  "version": "4.9.32",
   "zip": "FruitRadar.zip",
-  "sha256": "c4552aea803313c311b189cf2e2a212c5fb1bf45921070ccc5b721b7c9e429a5",
-  "taille": 1577787,
-  "notes": "CapCut : le fondu au noir se pose de nouveau tout seul. CapCut n'affiche plus le petit logo entre deux clips : FruitRadar sélectionne le 1er clip, pose « Black Fade », vérifie que c'est bien lui, puis « Appliquer à tout ». TikTok Studio : une fenêtre de couverture restée ouverte (bouton « Enregistrer » grisé) ne bloque plus l'éditeur : elle est refermée, et les légendes et le son se font quand même. Support : pour signaler un bug, écris juste ce qui s'est passé ; le journal de la vidéo et son diagnostic partent avec ton message.",
-  "date": "2026-11-30"
+  "sha256": "0b7062568c2e5849bddbadd3b5af61cf649ea5ea95c04ed2ad890b52e0e170f8",
+  "taille": 1578395,
+  "notes": "Grok Bot : FruitRadar ne croit plus à tort que ton Bot n'est pas configuré. La page du Bot met quelques secondes à afficher sa zone d'envoi ; FruitRadar l'attend maintenant (jusqu'à 30 s) et recharge la page une fois avant de passer par le chat de Grok.",
+  "date": "2026-12-01"
 }

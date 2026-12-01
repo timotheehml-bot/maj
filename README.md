@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.31** (30/11/2026)
+Dernière version : **4.9.32** (01/12/2026)
 
-> CapCut : le fondu au noir se pose de nouveau tout seul. CapCut n'affiche plus le petit logo entre deux clips : FruitRadar sélectionne le 1er clip, pose « Black Fade », vérifie que c'est bien lui, puis « Appliquer à tout ». TikTok Studio : une fenêtre de couverture restée ouverte (bouton « Enregistrer » grisé) ne bloque plus l'éditeur : elle est refermée, et les légendes et le son se font quand même. Support : pour signaler un bug, écris juste ce qui s'est passé ; le journal de la vidéo et son diagnostic partent avec ton message.
+> Grok Bot : FruitRadar ne croit plus à tort que ton Bot n'est pas configuré. La page du Bot met quelques secondes à afficher sa zone d'envoi ; FruitRadar l'attend maintenant (jusqu'à 30 s) et recharge la page une fois avant de passer par le chat de Grok.
 
-## [⬇ Télécharger FruitRadar 4.9.31](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.32](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,6 Mo.
 
