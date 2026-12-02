@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.36** (02/12/2026)
+Dernière version : **4.9.37** (02/12/2026)
 
-> Fondus au noir CapCut : ils se posent maintenant même quand la fenêtre des sites est étroite (calée sur une moitié d'écran, par exemple). Avant, FruitRadar n'y voyait plus la barre d'outils de CapCut, posait un seul fondu et s'arrêtait. Nouveau : tu choisis par où passent les clips de chaque vidéo — Grok Bot, le chat de Grok (/video) ou la page Imagine. Au lancement, puis à tout moment sur la fiche de la vidéo (ligne « Clips faits par »), même pendant qu'elle tourne : la scène déjà partie finit là où elle est, les suivantes passent par ton choix. « Refaire le clip » te demande avec quoi le refaire, scène par scène.
+> Affichage : le bloc « Clips faits par » du lancement écrasait les autres réglages (textes coupés mot par mot). Il est maintenant sur toute la largeur, propre. Toujours dans cette version : fondus au noir CapCut posés même quand la fenêtre des sites est étroite, et le choix Grok Bot / chat / Imagine par vidéo et par scène.
 
-## [⬇ Télécharger FruitRadar 4.9.36](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.37](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,6 Mo.
 

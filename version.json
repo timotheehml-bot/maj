@@ -1,8 +1,8 @@
 {
-  "version": "4.9.36",
+  "version": "4.9.37",
   "zip": "FruitRadar.zip",
-  "sha256": "6335b50d084354be248f2b2e3d245245af68e96886c3acddd47de7152bce3fcb",
-  "taille": 1598830,
-  "notes": "Fondus au noir CapCut : ils se posent maintenant même quand la fenêtre des sites est étroite (calée sur une moitié d'écran, par exemple). Avant, FruitRadar n'y voyait plus la barre d'outils de CapCut, posait un seul fondu et s'arrêtait. Nouveau : tu choisis par où passent les clips de chaque vidéo — Grok Bot, le chat de Grok (/video) ou la page Imagine. Au lancement, puis à tout moment sur la fiche de la vidéo (ligne « Clips faits par »), même pendant qu'elle tourne : la scène déjà partie finit là où elle est, les suivantes passent par ton choix. « Refaire le clip » te demande avec quoi le refaire, scène par scène.",
+  "sha256": "dab11d37fe4699faa971cbbd9f6d7805a9183ea291edd794c735b04f2c9d82db",
+  "taille": 1598943,
+  "notes": "Affichage : le bloc « Clips faits par » du lancement écrasait les autres réglages (textes coupés mot par mot). Il est maintenant sur toute la largeur, propre. Toujours dans cette version : fondus au noir CapCut posés même quand la fenêtre des sites est étroite, et le choix Grok Bot / chat / Imagine par vidéo et par scène.",
   "date": "2026-12-02"
 }
