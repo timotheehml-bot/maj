@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.34** (02/12/2026)
+Dernière version : **4.9.36** (02/12/2026)
 
-> Grok Bot : strictement une scène à la fois (un prompt avec son image, le clip est récupéré, puis le prompt suivant) — et pareil si le Bot est en panne et que la vidéo passe par le chat. Scènes en double : chaque clip est comparé à l'image de sa scène avant le montage ; un doublon est refait tout seul, et une vidéo qui en garde un n'est jamais publiée automatiquement. Saisies : le curseur ne saute plus hors du champ pendant que tu écris (personnages, styles, recherche). TikTok Studio : légendes générées en français, hashtags liés un par un, miniature posée en dernier. CapCut : le fondu au noir est compté sur la piste après la pose, et étendu à tous les raccords s'il en manque. Mot fort : écrit dans le décor, en perspective et en petit. Titre de miniature : la forme la plus forte, plus forcément une question.
+> Fondus au noir CapCut : ils se posent maintenant même quand la fenêtre des sites est étroite (calée sur une moitié d'écran, par exemple). Avant, FruitRadar n'y voyait plus la barre d'outils de CapCut, posait un seul fondu et s'arrêtait. Nouveau : tu choisis par où passent les clips de chaque vidéo — Grok Bot, le chat de Grok (/video) ou la page Imagine. Au lancement, puis à tout moment sur la fiche de la vidéo (ligne « Clips faits par »), même pendant qu'elle tourne : la scène déjà partie finit là où elle est, les suivantes passent par ton choix. « Refaire le clip » te demande avec quoi le refaire, scène par scène.
 
-## [⬇ Télécharger FruitRadar 4.9.34](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.36](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,6 Mo.
 
