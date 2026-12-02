@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.33** (01/12/2026)
+Dernière version : **4.9.34** (02/12/2026)
 
-> Grok Bot : une scène à la fois. La scène suivante attend dans la zone de saisie du Bot et part dès que le clip d'avant est téléchargé ; un clip que le Bot refait pour une scène déjà finie n'est plus rangé dans une autre scène (fini, la même scène en double). TikTok Studio : FruitRadar attend que TikTok ait fini de traiter la vidéo (bouton « Monter » grisé) avant les légendes et le son, choisit le français avant de générer les légendes, et met la miniature en dernier, en attendant que sa fenêtre soit prête.
+> Grok Bot : strictement une scène à la fois (un prompt avec son image, le clip est récupéré, puis le prompt suivant) — et pareil si le Bot est en panne et que la vidéo passe par le chat. Scènes en double : chaque clip est comparé à l'image de sa scène avant le montage ; un doublon est refait tout seul, et une vidéo qui en garde un n'est jamais publiée automatiquement. Saisies : le curseur ne saute plus hors du champ pendant que tu écris (personnages, styles, recherche). TikTok Studio : légendes générées en français, hashtags liés un par un, miniature posée en dernier. CapCut : le fondu au noir est compté sur la piste après la pose, et étendu à tous les raccords s'il en manque. Mot fort : écrit dans le décor, en perspective et en petit. Titre de miniature : la forme la plus forte, plus forcément une question.
 
-## [⬇ Télécharger FruitRadar 4.9.33](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.34](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,6 Mo.
 
