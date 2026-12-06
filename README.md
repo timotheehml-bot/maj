@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.37** (02/12/2026)
+Dernière version : **4.9.38** (06/12/2026)
 
-> Affichage : le bloc « Clips faits par » du lancement écrasait les autres réglages (textes coupés mot par mot). Il est maintenant sur toute la largeur, propre. Toujours dans cette version : fondus au noir CapCut posés même quand la fenêtre des sites est étroite, et le choix Grok Bot / chat / Imagine par vidéo et par scène.
+> Claude reçoit toujours tes fichiers : FruitRadar vérifie que la vidéo, le métaprompt et la demande sont bien joints avant d'envoyer, et recommence tout seul sinon. CapCut : la timeline est dézoomée à fond avant de poser les clips et les fondus (plus de clips superposés quand le zoom est au maximum). Radar : les vidéos se lisent dans FruitRadar, dans la carte ou la fiche, avec le son activé. Réglages → Montage et TikTok : langue des légendes, hashtags cliquables et miniature en couverture, à cocher ou décocher.
 
-## [⬇ Télécharger FruitRadar 4.9.37](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.38](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,6 Mo.
 

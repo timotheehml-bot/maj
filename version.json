@@ -1,8 +1,8 @@
 {
-  "version": "4.9.37",
+  "version": "4.9.38",
   "zip": "FruitRadar.zip",
-  "sha256": "dab11d37fe4699faa971cbbd9f6d7805a9183ea291edd794c735b04f2c9d82db",
-  "taille": 1598943,
-  "notes": "Affichage : le bloc « Clips faits par » du lancement écrasait les autres réglages (textes coupés mot par mot). Il est maintenant sur toute la largeur, propre. Toujours dans cette version : fondus au noir CapCut posés même quand la fenêtre des sites est étroite, et le choix Grok Bot / chat / Imagine par vidéo et par scène.",
-  "date": "2026-12-02"
+  "sha256": "2a9f641d25a6ab3c7d74b54c6d6ab35def8aca4fe3ab2242a345f55cca0fac03",
+  "taille": 1606856,
+  "notes": "Claude reçoit toujours tes fichiers : FruitRadar vérifie que la vidéo, le métaprompt et la demande sont bien joints avant d'envoyer, et recommence tout seul sinon. CapCut : la timeline est dézoomée à fond avant de poser les clips et les fondus (plus de clips superposés quand le zoom est au maximum). Radar : les vidéos se lisent dans FruitRadar, dans la carte ou la fiche, avec le son activé. Réglages → Montage et TikTok : langue des légendes, hashtags cliquables et miniature en couverture, à cocher ou décocher.",
+  "date": "2026-12-06"
 }
