@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.38** (06/12/2026)
+Dernière version : **4.9.40** (07/12/2026)
 
-> Claude reçoit toujours tes fichiers : FruitRadar vérifie que la vidéo, le métaprompt et la demande sont bien joints avant d'envoyer, et recommence tout seul sinon. CapCut : la timeline est dézoomée à fond avant de poser les clips et les fondus (plus de clips superposés quand le zoom est au maximum). Radar : les vidéos se lisent dans FruitRadar, dans la carte ou la fiche, avec le son activé. Réglages → Montage et TikTok : langue des légendes, hashtags cliquables et miniature en couverture, à cocher ou décocher.
+> TikTok Studio : chaque geste (description, éditeur, légendes, son, couverture) est vérifié et recommencé s'il rate, au lieu de passer en « à faire à la main ». Si la fenêtre était réduite ou cachée, FruitRadar la réaffiche le temps du geste. Le bon son est repris après un clic raté (avant, le 1er favori partait à sa place). Miniature : case « Écrire PARTIE 1 sur la miniature » au lancement ; décochée, le titre seul. Une suite affiche son numéro par défaut.
 
-## [⬇ Télécharger FruitRadar 4.9.38](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.40](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,6 Mo.
 

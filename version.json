@@ -1,8 +1,8 @@
 {
-  "version": "4.9.38",
+  "version": "4.9.40",
   "zip": "FruitRadar.zip",
-  "sha256": "2a9f641d25a6ab3c7d74b54c6d6ab35def8aca4fe3ab2242a345f55cca0fac03",
-  "taille": 1606856,
-  "notes": "Claude reçoit toujours tes fichiers : FruitRadar vérifie que la vidéo, le métaprompt et la demande sont bien joints avant d'envoyer, et recommence tout seul sinon. CapCut : la timeline est dézoomée à fond avant de poser les clips et les fondus (plus de clips superposés quand le zoom est au maximum). Radar : les vidéos se lisent dans FruitRadar, dans la carte ou la fiche, avec le son activé. Réglages → Montage et TikTok : langue des légendes, hashtags cliquables et miniature en couverture, à cocher ou décocher.",
-  "date": "2026-12-06"
+  "sha256": "7e0f4a59f710679ecccb0a47f77c583b9d3c4a2b1d91c0a73f013a952b6ed530",
+  "taille": 1613945,
+  "notes": "TikTok Studio : chaque geste (description, éditeur, légendes, son, couverture) est vérifié et recommencé s'il rate, au lieu de passer en « à faire à la main ». Si la fenêtre était réduite ou cachée, FruitRadar la réaffiche le temps du geste. Le bon son est repris après un clic raté (avant, le 1er favori partait à sa place). Miniature : case « Écrire PARTIE 1 sur la miniature » au lancement ; décochée, le titre seul. Une suite affiche son numéro par défaut.",
+  "date": "2026-12-07"
 }
