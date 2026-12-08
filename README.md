@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.45** (08/12/2026)
+Dernière version : **4.9.46** (08/12/2026)
 
-> TikTok Studio : correction du plantage « Une erreur est survenue » pendant la description, et la fenêtre TikTok ne passe plus devant tes autres fenêtres.
+> Une vidéo terminée ou mise à la corbeille te ramène à la page « Nouvelle vidéo ».
 
-## [⬇ Télécharger FruitRadar 4.9.45](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.46](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,6 Mo.
 

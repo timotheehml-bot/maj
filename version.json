@@ -1,8 +1,8 @@
 {
-  "version": "4.9.45",
+  "version": "4.9.46",
   "zip": "FruitRadar.zip",
-  "sha256": "020a2427eb3ae8649e4892250ee236536027f1b7fb6ffa0d1ebdb1ebef1f2abd",
-  "taille": 1615900,
-  "notes": "TikTok Studio : correction du plantage « Une erreur est survenue » pendant la description, et la fenêtre TikTok ne passe plus devant tes autres fenêtres.",
+  "sha256": "0262d759f005fce8c55828fc954c72771da8737889cdac43880886b7f86e3758",
+  "taille": 1616022,
+  "notes": "Une vidéo terminée ou mise à la corbeille te ramène à la page « Nouvelle vidéo ».",
   "date": "2026-12-08"
 }
