@@ -1,8 +1,8 @@
 {
-  "version": "4.9.40",
+  "version": "4.9.45",
   "zip": "FruitRadar.zip",
-  "sha256": "7e0f4a59f710679ecccb0a47f77c583b9d3c4a2b1d91c0a73f013a952b6ed530",
-  "taille": 1613945,
-  "notes": "TikTok Studio : chaque geste (description, éditeur, légendes, son, couverture) est vérifié et recommencé s'il rate, au lieu de passer en « à faire à la main ». Si la fenêtre était réduite ou cachée, FruitRadar la réaffiche le temps du geste. Le bon son est repris après un clic raté (avant, le 1er favori partait à sa place). Miniature : case « Écrire PARTIE 1 sur la miniature » au lancement ; décochée, le titre seul. Une suite affiche son numéro par défaut.",
-  "date": "2026-12-07"
+  "sha256": "020a2427eb3ae8649e4892250ee236536027f1b7fb6ffa0d1ebdb1ebef1f2abd",
+  "taille": 1615900,
+  "notes": "TikTok Studio : correction du plantage « Une erreur est survenue » pendant la description, et la fenêtre TikTok ne passe plus devant tes autres fenêtres.",
+  "date": "2026-12-08"
 }
