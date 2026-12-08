@@ -1,8 +1,8 @@
 {
-  "version": "4.9.48",
+  "version": "4.9.49",
   "zip": "FruitRadar.zip",
-  "sha256": "bdb82f22f86d94997d00f425f177fe4b99a1660012410883a274c855609c6699",
-  "taille": 1616624,
-  "notes": "TikTok Studio plus rapide ; nouveau réglage « Afficher TikTok quelques secondes si sa page est cachée » (Réglages → Création).",
+  "sha256": "f521a9b3b8d6c1d31e3a4e13bce55e41a1c2d0910ce0e248957540b7aa9b89ee",
+  "taille": 1627374,
+  "notes": "5 hashtags au plus, sans numéro de partie ; clips refaits : l'ancien est gardé, flèches pour comparer et choisir ; numéro de partie de la miniature modifiable ; réglage « Après un clip refait » (Réglages → Montage et TikTok).",
   "date": "2026-12-08"
 }

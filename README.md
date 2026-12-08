@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.48** (08/12/2026)
+Dernière version : **4.9.49** (08/12/2026)
 
-> TikTok Studio plus rapide ; nouveau réglage « Afficher TikTok quelques secondes si sa page est cachée » (Réglages → Création).
+> 5 hashtags au plus, sans numéro de partie ; clips refaits : l'ancien est gardé, flèches pour comparer et choisir ; numéro de partie de la miniature modifiable ; réglage « Après un clip refait » (Réglages → Montage et TikTok).
 
-## [⬇ Télécharger FruitRadar 4.9.48](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.49](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,6 Mo.
 
