@@ -1,8 +1,8 @@
 {
-  "version": "4.9.49",
+  "version": "4.9.50",
   "zip": "FruitRadar.zip",
-  "sha256": "f521a9b3b8d6c1d31e3a4e13bce55e41a1c2d0910ce0e248957540b7aa9b89ee",
-  "taille": 1627374,
-  "notes": "5 hashtags au plus, sans numéro de partie ; clips refaits : l'ancien est gardé, flèches pour comparer et choisir ; numéro de partie de la miniature modifiable ; réglage « Après un clip refait » (Réglages → Montage et TikTok).",
+  "sha256": "827199ec91e5c41f79d3cfac1cb673f24f75fb6eaf8be8ca38a59803fc3b1e15",
+  "taille": 1631682,
+  "notes": "Vidéo TikTok impossible à télécharger : message clair en français, second essai automatique par un onglet TikTok, puis plan B (donner le fichier ou coller un autre lien) ; 5 hashtags au plus ; clips refaits gardés avec flèches pour comparer.",
   "date": "2026-12-08"
 }
