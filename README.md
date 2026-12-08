@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.50** (08/12/2026)
+Dernière version : **4.9.52** (08/12/2026)
 
-> Vidéo TikTok impossible à télécharger : message clair en français, second essai automatique par un onglet TikTok, puis plan B (donner le fichier ou coller un autre lien) ; 5 hashtags au plus ; clips refaits gardés avec flèches pour comparer.
+> Claude ne recevait plus la demande (fichiers restés d'un essai précédent dans sa zone de saisie) : corrigé ; vidéo TikTok impossible à télécharger : message clair, second essai par un onglet TikTok, plan B (donner le fichier ou coller un autre lien).
 
-## [⬇ Télécharger FruitRadar 4.9.50](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.52](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,6 Mo.
 
