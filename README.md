@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.46** (08/12/2026)
+Dernière version : **4.9.48** (08/12/2026)
 
-> Une vidéo terminée ou mise à la corbeille te ramène à la page « Nouvelle vidéo ».
+> TikTok Studio plus rapide ; nouveau réglage « Afficher TikTok quelques secondes si sa page est cachée » (Réglages → Création).
 
-## [⬇ Télécharger FruitRadar 4.9.46](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.48](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,6 Mo.
 

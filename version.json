@@ -1,8 +1,8 @@
 {
-  "version": "4.9.46",
+  "version": "4.9.48",
   "zip": "FruitRadar.zip",
-  "sha256": "0262d759f005fce8c55828fc954c72771da8737889cdac43880886b7f86e3758",
-  "taille": 1616022,
-  "notes": "Une vidéo terminée ou mise à la corbeille te ramène à la page « Nouvelle vidéo ».",
+  "sha256": "bdb82f22f86d94997d00f425f177fe4b99a1660012410883a274c855609c6699",
+  "taille": 1616624,
+  "notes": "TikTok Studio plus rapide ; nouveau réglage « Afficher TikTok quelques secondes si sa page est cachée » (Réglages → Création).",
   "date": "2026-12-08"
 }
