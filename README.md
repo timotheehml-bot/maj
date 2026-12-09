@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.52** (08/12/2026)
+Dernière version : **4.9.53** (09/12/2026)
 
-> Claude ne recevait plus la demande (fichiers restés d'un essai précédent dans sa zone de saisie) : corrigé ; vidéo TikTok impossible à télécharger : message clair, second essai par un onglet TikTok, plan B (donner le fichier ou coller un autre lien).
+> Export CapCut : si le téléchargement ne démarre pas, la page s'affiche quelques secondes pour le lancer puis se remet derrière ; la confirmation « arrêter l'exportation » est cliquée quand un export est relancé.
 
-## [⬇ Télécharger FruitRadar 4.9.52](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.53](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,6 Mo.
 

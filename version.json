@@ -1,8 +1,8 @@
 {
-  "version": "4.9.52",
+  "version": "4.9.53",
   "zip": "FruitRadar.zip",
-  "sha256": "8aea81339ccdba880644f7e3f8ec85fef9df3c973fac59e9f98f415c4482a259",
-  "taille": 1632657,
-  "notes": "Claude ne recevait plus la demande (fichiers restés d'un essai précédent dans sa zone de saisie) : corrigé ; vidéo TikTok impossible à télécharger : message clair, second essai par un onglet TikTok, plan B (donner le fichier ou coller un autre lien).",
-  "date": "2026-12-08"
+  "sha256": "bd7a8c6d5d7cbac4f8603ffebfa5ad269a15b3e91152ab972c178e553631854c",
+  "taille": 1634066,
+  "notes": "Export CapCut : si le téléchargement ne démarre pas, la page s'affiche quelques secondes pour le lancer puis se remet derrière ; la confirmation « arrêter l'exportation » est cliquée quand un export est relancé.",
+  "date": "2026-12-09"
 }
