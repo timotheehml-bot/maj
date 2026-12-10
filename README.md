@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.53** (09/12/2026)
+Dernière version : **4.9.58** (10/12/2026)
 
-> Export CapCut : si le téléchargement ne démarre pas, la page s'affiche quelques secondes pour le lancer puis se remet derrière ; la confirmation « arrêter l'exportation » est cliquée quand un export est relancé.
+> TikTok Studio fiable : description et hashtags posés correctement même quand la fenêtre TikTok n'est pas devant ; si la page TikTok est cachée, elle s'affiche le temps du montage puis retrouve sa place (réglage dans Montage et TikTok). Nouvelle vidéo : réglages plus clairs, tes choix sont retenus d'une vidéo à l'autre, et « PARTIE 1 » sur la miniature peut être laissé au choix de Claude.
 
-## [⬇ Télécharger FruitRadar 4.9.53](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.58](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,6 Mo.
 
