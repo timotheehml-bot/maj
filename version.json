@@ -1,8 +1,8 @@
 {
-  "version": "4.9.58",
+  "version": "4.9.59",
   "zip": "FruitRadar.zip",
-  "sha256": "ae4be4480a7d964a7e69862ac3cee052fa69d55280ceba562c90e870302fd49b",
-  "taille": 1643940,
-  "notes": "TikTok Studio fiable : description et hashtags posés correctement même quand la fenêtre TikTok n'est pas devant ; si la page TikTok est cachée, elle s'affiche le temps du montage puis retrouve sa place (réglage dans Montage et TikTok). Nouvelle vidéo : réglages plus clairs, tes choix sont retenus d'une vidéo à l'autre, et « PARTIE 1 » sur la miniature peut être laissé au choix de Claude.",
+  "sha256": "893ea85b69357f5e1f854b2512254072d6585f15cd4ff7500b25d76de227b366",
+  "taille": 1644619,
+  "notes": "Transcription : si VideoTranscriber affiche un message de limite, FruitRadar passe tout de suite à TurboScribe au lieu d'attendre. TikTok Studio fiable : description et hashtags posés correctement même quand la fenêtre TikTok n'est pas devant ; si la page TikTok est cachée, elle s'affiche le temps du montage puis retrouve sa place (réglage dans Montage et TikTok). Nouvelle vidéo : réglages plus clairs, tes choix sont retenus d'une vidéo à l'autre, et « PARTIE 1 » sur la miniature peut être laissé au choix de Claude.",
   "date": "2026-12-10"
 }
