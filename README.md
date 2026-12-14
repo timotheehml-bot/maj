@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.59** (10/12/2026)
+Dernière version : **4.9.73** (14/12/2026)
 
-> Transcription : si VideoTranscriber affiche un message de limite, FruitRadar passe tout de suite à TurboScribe au lieu d'attendre. TikTok Studio fiable : description et hashtags posés correctement même quand la fenêtre TikTok n'est pas devant ; si la page TikTok est cachée, elle s'affiche le temps du montage puis retrouve sa place (réglage dans Montage et TikTok). Nouvelle vidéo : réglages plus clairs, tes choix sont retenus d'une vidéo à l'autre, et « PARTIE 1 » sur la miniature peut être laissé au choix de Claude.
+> Montage plus pro : Claude choisit pour chaque raccord une transition gratuite de CapCut qui suit l'action (glissement, balayage, zoom, flash…), FruitRadar la pose et la vérifie ; fondu au noir sinon. Vidéo plus vive : clips accélérés ×1,1, ou « Claude décide » scène par scène sans abîmer les dialogues. Son TikTok à choisir pour chaque vidéo parmi tes favoris. Espace CapCut plein : la bibliothèque est vidée toute seule. Dialogues qui remplissent chaque scène, couverture TikTok vérifiée avant publication, et un encadré « Ce qu'il faut faire » si le montage ou l'export rate.
 
-## [⬇ Télécharger FruitRadar 4.9.59](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.73](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,6 Mo.
 
