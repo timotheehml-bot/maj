@@ -1,8 +1,8 @@
 {
-  "version": "4.9.74",
+  "version": "4.9.75",
   "zip": "FruitRadar.zip",
-  "sha256": "7a3f36c956d6e2286391e378138865ab4e068b848aecdbf66dc8f0eb9cb6e577",
-  "taille": 1705838,
-  "notes": "Montage plus pro : Claude choisit pour chaque raccord une transition gratuite de CapCut qui suit l'action (glissement, balayage, zoom, flash…), FruitRadar la pose et la vérifie ; fondu au noir sinon. Vidéo plus vive : clips accélérés ×1,1, ou « Claude décide » scène par scène sans abîmer les dialogues. Son TikTok à choisir pour chaque vidéo parmi tes favoris. Espace CapCut plein : la bibliothèque est vidée toute seule. Dialogues qui remplissent chaque scène, couverture TikTok vérifiée avant publication, et un encadré « Ce qu'il faut faire » si le montage ou l'export rate.",
-  "date": "2026-12-14"
+  "sha256": "687f0a3f74134a667ed58f565d02b4deee68ad3577d30fdb9e322e74968b8c91",
+  "taille": 1706926,
+  "notes": "Histoires plus variées : FruitRadar donne à Claude tes 10 dernières histoires pour qu'il n'en reprenne ni l'univers, ni les personnages, ni les décors, ni la façon d'ouvrir. Montage plus pro : une transition CapCut choisie par Claude pour chaque raccord, posée et vérifiée (fondu au noir sinon). Clips accélérés ×1,1 ou « Claude décide ». Son TikTok parmi tes favoris. Bibliothèque CapCut vidée toute seule quand elle est pleine. Couverture TikTok vérifiée, et un encadré « Ce qu'il faut faire » si le montage ou l'export rate.",
+  "date": "2026-12-15"
 }

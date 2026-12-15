@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.74** (14/12/2026)
+Dernière version : **4.9.75** (15/12/2026)
 
-> Montage plus pro : Claude choisit pour chaque raccord une transition gratuite de CapCut qui suit l'action (glissement, balayage, zoom, flash…), FruitRadar la pose et la vérifie ; fondu au noir sinon. Vidéo plus vive : clips accélérés ×1,1, ou « Claude décide » scène par scène sans abîmer les dialogues. Son TikTok à choisir pour chaque vidéo parmi tes favoris. Espace CapCut plein : la bibliothèque est vidée toute seule. Dialogues qui remplissent chaque scène, couverture TikTok vérifiée avant publication, et un encadré « Ce qu'il faut faire » si le montage ou l'export rate.
+> Histoires plus variées : FruitRadar donne à Claude tes 10 dernières histoires pour qu'il n'en reprenne ni l'univers, ni les personnages, ni les décors, ni la façon d'ouvrir. Montage plus pro : une transition CapCut choisie par Claude pour chaque raccord, posée et vérifiée (fondu au noir sinon). Clips accélérés ×1,1 ou « Claude décide ». Son TikTok parmi tes favoris. Bibliothèque CapCut vidée toute seule quand elle est pleine. Couverture TikTok vérifiée, et un encadré « Ce qu'il faut faire » si le montage ou l'export rate.
 
-## [⬇ Télécharger FruitRadar 4.9.74](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.75](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,6 Mo.
 
