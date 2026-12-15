@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.75** (15/12/2026)
+Dernière version : **4.9.76** (15/12/2026)
 
-> Histoires plus variées : FruitRadar donne à Claude tes 10 dernières histoires pour qu'il n'en reprenne ni l'univers, ni les personnages, ni les décors, ni la façon d'ouvrir. Montage plus pro : une transition CapCut choisie par Claude pour chaque raccord, posée et vérifiée (fondu au noir sinon). Clips accélérés ×1,1 ou « Claude décide ». Son TikTok parmi tes favoris. Bibliothèque CapCut vidée toute seule quand elle est pleine. Couverture TikTok vérifiée, et un encadré « Ce qu'il faut faire » si le montage ou l'export rate.
+> Vidéos Grok sans texte à l'écran, et chaque réplique dite par le bon personnage avec sa voix : prompts vidéo sans majuscules ni guillemets, voix verrouillées identiques dans toutes les scènes, contrôle avant Grok. Accessoires choisis par Claude quand ils vont au personnage. Histoires plus variées : Claude reçoit tes 10 dernières histoires. Montage : une transition CapCut par raccord, clips accélérés ×1,1 ou « Claude décide », son TikTok parmi tes favoris, bibliothèque CapCut vidée quand elle est pleine.
 
-## [⬇ Télécharger FruitRadar 4.9.75](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.76](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,6 Mo.
 

@@ -1,8 +1,8 @@
 {
-  "version": "4.9.75",
+  "version": "4.9.76",
   "zip": "FruitRadar.zip",
-  "sha256": "687f0a3f74134a667ed58f565d02b4deee68ad3577d30fdb9e322e74968b8c91",
-  "taille": 1706926,
-  "notes": "Histoires plus variées : FruitRadar donne à Claude tes 10 dernières histoires pour qu'il n'en reprenne ni l'univers, ni les personnages, ni les décors, ni la façon d'ouvrir. Montage plus pro : une transition CapCut choisie par Claude pour chaque raccord, posée et vérifiée (fondu au noir sinon). Clips accélérés ×1,1 ou « Claude décide ». Son TikTok parmi tes favoris. Bibliothèque CapCut vidée toute seule quand elle est pleine. Couverture TikTok vérifiée, et un encadré « Ce qu'il faut faire » si le montage ou l'export rate.",
+  "sha256": "df70025e312980eb99d4dfbf726d8930996dfedeaeef9a5da3a07dff4f89eed4",
+  "taille": 1709789,
+  "notes": "Vidéos Grok sans texte à l'écran, et chaque réplique dite par le bon personnage avec sa voix : prompts vidéo sans majuscules ni guillemets, voix verrouillées identiques dans toutes les scènes, contrôle avant Grok. Accessoires choisis par Claude quand ils vont au personnage. Histoires plus variées : Claude reçoit tes 10 dernières histoires. Montage : une transition CapCut par raccord, clips accélérés ×1,1 ou « Claude décide », son TikTok parmi tes favoris, bibliothèque CapCut vidée quand elle est pleine.",
   "date": "2026-12-15"
 }
