@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.76** (15/12/2026)
+Dernière version : **4.9.78** (16/12/2026)
 
-> Vidéos Grok sans texte à l'écran, et chaque réplique dite par le bon personnage avec sa voix : prompts vidéo sans majuscules ni guillemets, voix verrouillées identiques dans toutes les scènes, contrôle avant Grok. Accessoires choisis par Claude quand ils vont au personnage. Histoires plus variées : Claude reçoit tes 10 dernières histoires. Montage : une transition CapCut par raccord, clips accélérés ×1,1 ou « Claude décide », son TikTok parmi tes favoris, bibliothèque CapCut vidée quand elle est pleine.
+> Transcription : quand VideoTranscriber a atteint son nouveau plafond de 2 par jour, TurboScribe prend le relais tout de suite. Dialogue toujours en français jusqu'au dernier mot, transitions bien visibles (0,5 à 1 seconde). Vidéos Grok sans texte à l'écran, chaque réplique dite par le bon personnage avec sa voix. Accessoires choisis par Claude. Histoires plus variées : Claude reçoit tes 10 dernières histoires.
 
-## [⬇ Télécharger FruitRadar 4.9.76](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.78](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,6 Mo.
 

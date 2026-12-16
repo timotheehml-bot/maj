@@ -1,8 +1,8 @@
 {
-  "version": "4.9.76",
+  "version": "4.9.78",
   "zip": "FruitRadar.zip",
-  "sha256": "df70025e312980eb99d4dfbf726d8930996dfedeaeef9a5da3a07dff4f89eed4",
-  "taille": 1709789,
-  "notes": "Vidéos Grok sans texte à l'écran, et chaque réplique dite par le bon personnage avec sa voix : prompts vidéo sans majuscules ni guillemets, voix verrouillées identiques dans toutes les scènes, contrôle avant Grok. Accessoires choisis par Claude quand ils vont au personnage. Histoires plus variées : Claude reçoit tes 10 dernières histoires. Montage : une transition CapCut par raccord, clips accélérés ×1,1 ou « Claude décide », son TikTok parmi tes favoris, bibliothèque CapCut vidée quand elle est pleine.",
-  "date": "2026-12-15"
+  "sha256": "3867e30e560ab2a9fce1d88d2d55dbc272620f4f7c79dea29e5eeddeed092c5d",
+  "taille": 1710697,
+  "notes": "Transcription : quand VideoTranscriber a atteint son nouveau plafond de 2 par jour, TurboScribe prend le relais tout de suite. Dialogue toujours en français jusqu'au dernier mot, transitions bien visibles (0,5 à 1 seconde). Vidéos Grok sans texte à l'écran, chaque réplique dite par le bon personnage avec sa voix. Accessoires choisis par Claude. Histoires plus variées : Claude reçoit tes 10 dernières histoires.",
+  "date": "2026-12-16"
 }
