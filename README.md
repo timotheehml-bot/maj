@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.78** (16/12/2026)
+Dernière version : **4.9.79** (16/12/2026)
 
-> Transcription : quand VideoTranscriber a atteint son nouveau plafond de 2 par jour, TurboScribe prend le relais tout de suite. Dialogue toujours en français jusqu'au dernier mot, transitions bien visibles (0,5 à 1 seconde). Vidéos Grok sans texte à l'écran, chaque réplique dite par le bon personnage avec sa voix. Accessoires choisis par Claude. Histoires plus variées : Claude reçoit tes 10 dernières histoires.
+> Vidéos plus courtes : 60 à 70 secondes au total. Transcription : quand VideoTranscriber a atteint son plafond de 2 par jour, TurboScribe prend le relais tout de suite. Dialogue toujours en français jusqu'au dernier mot, transitions bien visibles. Vidéos Grok sans texte à l'écran, chaque réplique dite par le bon personnage avec sa voix. Accessoires choisis par Claude. Histoires plus variées : Claude reçoit tes 10 dernières histoires.
 
-## [⬇ Télécharger FruitRadar 4.9.78](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.79](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,6 Mo.
 
