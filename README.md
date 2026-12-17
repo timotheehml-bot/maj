@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.90** (17/12/2026)
+Dernière version : **4.9.92** (17/12/2026)
 
-> « Clips faits par » : Grok Bot ou Chat (/video). L'option Imagine est retirée. Un conseil s'affiche sous le choix : si les voix sont bizarres ou les mots mal prononcés avec l'un, essaie l'autre.
+> Récupération de la vidéo TikTok à reproduire plus solide : le téléchargement direct est tenté deux fois, et par l'onglet TikTok la page est rechargée puis le fichier redemandé si TikTok le refuse au premier essai (plus de temps laissé aux longues vidéos). Le message de pause donne la vraie raison du refus.
 
-## [⬇ Télécharger FruitRadar 4.9.90](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.92](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,7 Mo.
 
