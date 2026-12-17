@@ -1,8 +1,8 @@
 {
-  "version": "4.9.89",
+  "version": "4.9.90",
   "zip": "FruitRadar.zip",
-  "sha256": "f0eb9caa5df40bb83f45f2f8e6ee5cc10d8445c547018e8ae9ba5cf92d07e0c2",
-  "taille": 1751916,
-  "notes": "Correction : après « Refaire le clip » avec une remarque, le clip repart tout de suite une fois le prompt corrigé par Claude (il pouvait rester en attente 5 minutes). Nouveaux raccourcis dans « Refaire le clip » : mauvais personnage qui parle, réplique volée, mauvaise voix, apparence d'un personnage… un clic ajoute le problème à ta remarque. Le nouveau clip est gardé pour le montage, l'ancien reste dans la fiche.",
+  "sha256": "ae85d19d621a6e7b9409b6f893bbd419b3307b064aa4d01a51ca6add835127e2",
+  "taille": 1752249,
+  "notes": "« Clips faits par » : Grok Bot ou Chat (/video). L'option Imagine est retirée. Un conseil s'affiche sous le choix : si les voix sont bizarres ou les mots mal prononcés avec l'un, essaie l'autre.",
   "date": "2026-12-17"
 }

@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.89** (17/12/2026)
+Dernière version : **4.9.90** (17/12/2026)
 
-> Correction : après « Refaire le clip » avec une remarque, le clip repart tout de suite une fois le prompt corrigé par Claude (il pouvait rester en attente 5 minutes). Nouveaux raccourcis dans « Refaire le clip » : mauvais personnage qui parle, réplique volée, mauvaise voix, apparence d'un personnage… un clic ajoute le problème à ta remarque. Le nouveau clip est gardé pour le montage, l'ancien reste dans la fiche.
+> « Clips faits par » : Grok Bot ou Chat (/video). L'option Imagine est retirée. Un conseil s'affiche sous le choix : si les voix sont bizarres ou les mots mal prononcés avec l'un, essaie l'autre.
 
-## [⬇ Télécharger FruitRadar 4.9.89](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.90](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,7 Mo.
 
