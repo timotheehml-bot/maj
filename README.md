@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.86** (16/12/2026)
+Dernière version : **4.9.87** (17/12/2026)
 
-> Nouvelle option « Transitions » au lancement : choisies par Claude (simples et courtes) ou fondus au noir, modifiable sur la fiche de la vidéo. Nouveau moteur vidéo : Seedance 2.5 ou HappyWan sur Dreamina (abonnement Dreamina nécessaire). Bouton « Refaire les planches » des personnages. CapCut affiché en anglais pris en charge pour les transitions. Retour au Metaprompt V6 d'origine, avec un accessoire choisi par Claude pour chaque personnage.
+> Écran de lancement réorganisé : « Vidéos faites par », puis les choix de route Grok juste en dessous, puis « Transitions ». Deux nouveaux tests de connexion : « Dreamina · Seedance 2.5 » et « Dreamina · HappyWan » (compte, modèle, réglages et champs de saisie vérifiés, sans rien générer ni dépenser de crédits).
 
-## [⬇ Télécharger FruitRadar 4.9.86](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.87](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,7 Mo.
 

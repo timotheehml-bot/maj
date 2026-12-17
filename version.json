@@ -1,8 +1,8 @@
 {
-  "version": "4.9.86",
+  "version": "4.9.87",
   "zip": "FruitRadar.zip",
-  "sha256": "c7f3a83e5ff218fc8852a6a2746931650dcf16fe9f5c59fbb4f8f84604c45a1d",
-  "taille": 1734434,
-  "notes": "Nouvelle option « Transitions » au lancement : choisies par Claude (simples et courtes) ou fondus au noir, modifiable sur la fiche de la vidéo. Nouveau moteur vidéo : Seedance 2.5 ou HappyWan sur Dreamina (abonnement Dreamina nécessaire). Bouton « Refaire les planches » des personnages. CapCut affiché en anglais pris en charge pour les transitions. Retour au Metaprompt V6 d'origine, avec un accessoire choisi par Claude pour chaque personnage.",
-  "date": "2026-12-16"
+  "sha256": "44701691562cb8b005f44de42ffe84e9cbf0fcc7af2b5f865ce5da8979ab46d0",
+  "taille": 1736129,
+  "notes": "Écran de lancement réorganisé : « Vidéos faites par », puis les choix de route Grok juste en dessous, puis « Transitions ». Deux nouveaux tests de connexion : « Dreamina · Seedance 2.5 » et « Dreamina · HappyWan » (compte, modèle, réglages et champs de saisie vérifiés, sans rien générer ni dépenser de crédits).",
+  "date": "2026-12-17"
 }
