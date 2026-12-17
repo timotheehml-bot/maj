@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.87** (17/12/2026)
+Dernière version : **4.9.88** (17/12/2026)
 
-> Écran de lancement réorganisé : « Vidéos faites par », puis les choix de route Grok juste en dessous, puis « Transitions ». Deux nouveaux tests de connexion : « Dreamina · Seedance 2.5 » et « Dreamina · HappyWan » (compte, modèle, réglages et champs de saisie vérifiés, sans rien générer ni dépenser de crédits).
+> « Refaire le clip » avec une correction : écris ou dicte ce qui va et ce qui ne va pas, Claude réécrit le prompt de la scène, puis le clip est refait. Nouveau dans « Reproduire une vidéo » : « 10 idées similaires », le même thème avec dix autres histoires. Champs de texte qui grandissent et gardent le curseur ; dictée qui ne se coupe plus. Page de lancement plus courte, bouton Lancer toujours visible, connexions aux sites en liste.
 
-## [⬇ Télécharger FruitRadar 4.9.87](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.88](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,7 Mo.
 

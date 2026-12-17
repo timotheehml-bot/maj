@@ -1,8 +1,8 @@
 {
-  "version": "4.9.87",
+  "version": "4.9.88",
   "zip": "FruitRadar.zip",
-  "sha256": "44701691562cb8b005f44de42ffe84e9cbf0fcc7af2b5f865ce5da8979ab46d0",
-  "taille": 1736129,
-  "notes": "Écran de lancement réorganisé : « Vidéos faites par », puis les choix de route Grok juste en dessous, puis « Transitions ». Deux nouveaux tests de connexion : « Dreamina · Seedance 2.5 » et « Dreamina · HappyWan » (compte, modèle, réglages et champs de saisie vérifiés, sans rien générer ni dépenser de crédits).",
+  "sha256": "fc2a702cc96991fa834b1d6e7e65d255621bf4cf5e86dea6c95a825cc27e1566",
+  "taille": 1750137,
+  "notes": "« Refaire le clip » avec une correction : écris ou dicte ce qui va et ce qui ne va pas, Claude réécrit le prompt de la scène, puis le clip est refait. Nouveau dans « Reproduire une vidéo » : « 10 idées similaires », le même thème avec dix autres histoires. Champs de texte qui grandissent et gardent le curseur ; dictée qui ne se coupe plus. Page de lancement plus courte, bouton Lancer toujours visible, connexions aux sites en liste.",
   "date": "2026-12-17"
 }
