@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.88** (17/12/2026)
+Dernière version : **4.9.89** (17/12/2026)
 
-> « Refaire le clip » avec une correction : écris ou dicte ce qui va et ce qui ne va pas, Claude réécrit le prompt de la scène, puis le clip est refait. Nouveau dans « Reproduire une vidéo » : « 10 idées similaires », le même thème avec dix autres histoires. Champs de texte qui grandissent et gardent le curseur ; dictée qui ne se coupe plus. Page de lancement plus courte, bouton Lancer toujours visible, connexions aux sites en liste.
+> Correction : après « Refaire le clip » avec une remarque, le clip repart tout de suite une fois le prompt corrigé par Claude (il pouvait rester en attente 5 minutes). Nouveaux raccourcis dans « Refaire le clip » : mauvais personnage qui parle, réplique volée, mauvaise voix, apparence d'un personnage… un clic ajoute le problème à ta remarque. Le nouveau clip est gardé pour le montage, l'ancien reste dans la fiche.
 
-## [⬇ Télécharger FruitRadar 4.9.88](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.89](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,7 Mo.
 

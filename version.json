@@ -1,8 +1,8 @@
 {
-  "version": "4.9.88",
+  "version": "4.9.89",
   "zip": "FruitRadar.zip",
-  "sha256": "fc2a702cc96991fa834b1d6e7e65d255621bf4cf5e86dea6c95a825cc27e1566",
-  "taille": 1750137,
-  "notes": "« Refaire le clip » avec une correction : écris ou dicte ce qui va et ce qui ne va pas, Claude réécrit le prompt de la scène, puis le clip est refait. Nouveau dans « Reproduire une vidéo » : « 10 idées similaires », le même thème avec dix autres histoires. Champs de texte qui grandissent et gardent le curseur ; dictée qui ne se coupe plus. Page de lancement plus courte, bouton Lancer toujours visible, connexions aux sites en liste.",
+  "sha256": "f0eb9caa5df40bb83f45f2f8e6ee5cc10d8445c547018e8ae9ba5cf92d07e0c2",
+  "taille": 1751916,
+  "notes": "Correction : après « Refaire le clip » avec une remarque, le clip repart tout de suite une fois le prompt corrigé par Claude (il pouvait rester en attente 5 minutes). Nouveaux raccourcis dans « Refaire le clip » : mauvais personnage qui parle, réplique volée, mauvaise voix, apparence d'un personnage… un clic ajoute le problème à ta remarque. Le nouveau clip est gardé pour le montage, l'ancien reste dans la fiche.",
   "date": "2026-12-17"
 }
