@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.92** (17/12/2026)
+Dernière version : **4.9.93** (18/12/2026)
 
-> Récupération de la vidéo TikTok à reproduire plus solide : le téléchargement direct est tenté deux fois, et par l'onglet TikTok la page est rechargée puis le fichier redemandé si TikTok le refuse au premier essai (plus de temps laissé aux longues vidéos). Le message de pause donne la vraie raison du refus.
+> Quand la file de génération vidéo de Grok est pleine (« queue is full, try again in a minute »), FruitRadar attend tout seul (1, 2, 3… minutes) puis relance la scène dans une conversation neuve, sans compter d'échec. Pause seulement si la file reste pleine plus de 30 minutes.
 
-## [⬇ Télécharger FruitRadar 4.9.92](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.93](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,7 Mo.
 

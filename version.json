@@ -1,8 +1,8 @@
 {
-  "version": "4.9.92",
+  "version": "4.9.93",
   "zip": "FruitRadar.zip",
-  "sha256": "d478da3db5aed794323317af0014a3d2799769ad704c70cb3213f53f3cdc2841",
-  "taille": 1752948,
-  "notes": "Récupération de la vidéo TikTok à reproduire plus solide : le téléchargement direct est tenté deux fois, et par l'onglet TikTok la page est rechargée puis le fichier redemandé si TikTok le refuse au premier essai (plus de temps laissé aux longues vidéos). Le message de pause donne la vraie raison du refus.",
-  "date": "2026-12-17"
+  "sha256": "b86e0775f02a90964cf66a6bb9f9322c035f462979631b0ff0a614701bab3d35",
+  "taille": 1753830,
+  "notes": "Quand la file de génération vidéo de Grok est pleine (« queue is full, try again in a minute »), FruitRadar attend tout seul (1, 2, 3… minutes) puis relance la scène dans une conversation neuve, sans compter d'échec. Pause seulement si la file reste pleine plus de 30 minutes.",
+  "date": "2026-12-18"
 }
