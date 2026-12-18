@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.99** (18/12/2026)
+Dernière version : **4.9.100** (19/12/2026)
 
-> Nouveau : le choix entre le Metaprompt V6 et le Metaprompt V7 au lancement d'une vidéo, avec leurs différences expliquées. V6 : le métaprompt d'origine, le plus rodé. V7 : 18 styles avec une fiche chacun, rendu plus haut de gamme, une seule image jointe dans Grok, règles de voix plus strictes, reprise plus fidèle d'une vidéo virale. Les deux viennent du serveur FruitRadar avec ta clé.
+> Grok : quand il répond « file de génération pleine » ou « trop de générations en même temps », FruitRadar ne croit plus que ton quota est épuisé. Il attend quelques minutes sans lancer d'autre scène, puis relance tout seul la scène en modèle « Auto », plus léger. Ton modèle (Expert compris) est repris pour les scènes suivantes ; à la 2e file pleine d'une vidéo, le reste part en « Auto ».
 
-## [⬇ Télécharger FruitRadar 4.9.99](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.100](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,7 Mo.
 
