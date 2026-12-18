@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.96** (18/12/2026)
+Dernière version : **4.9.98** (18/12/2026)
 
-> Guide Dreamina dans Connexions et au lancement : prix des forfaits, crédits par seconde (Seedance 2.5 et HappyWan, en 480p, 720p et 1080p), nombre de vidéos par mois, l'offre Ultra conseillée pour faire beaucoup de vidéos, la qualité de chaque modèle et le mode d'emploi. Dreamina en anglais est maintenant reconnu. Pendant l'illimité, HappyWan et le 1080p passent directement en crédits.
+> « Refaire le clip » passe devant tout : plus aucune autre scène n'est lancée, le clip est refait en priorité, puis tu le valides (garder le nouveau, garder l'ancien, ou le refaire encore) et la suite reprend. Réglage « Après un clip refait », activé par défaut. Illimité Dreamina : avertissement au lancement, et choix entre un son, la page devant, ou les deux quand une scène attend ton clic.
 
-## [⬇ Télécharger FruitRadar 4.9.96](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.98](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,7 Mo.
 

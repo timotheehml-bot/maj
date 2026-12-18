@@ -1,8 +1,8 @@
 {
-  "version": "4.9.96",
+  "version": "4.9.98",
   "zip": "FruitRadar.zip",
-  "sha256": "ad53a849de2b6d1cd1e58280b485b199830985d722245eaedfe023c9265d8239",
-  "taille": 1775234,
-  "notes": "Guide Dreamina dans Connexions et au lancement : prix des forfaits, crédits par seconde (Seedance 2.5 et HappyWan, en 480p, 720p et 1080p), nombre de vidéos par mois, l'offre Ultra conseillée pour faire beaucoup de vidéos, la qualité de chaque modèle et le mode d'emploi. Dreamina en anglais est maintenant reconnu. Pendant l'illimité, HappyWan et le 1080p passent directement en crédits.",
+  "sha256": "eed7e83738413183e4a347c6565f03d71943d4d9aff0371dea59473c92632ec6",
+  "taille": 1777963,
+  "notes": "« Refaire le clip » passe devant tout : plus aucune autre scène n'est lancée, le clip est refait en priorité, puis tu le valides (garder le nouveau, garder l'ancien, ou le refaire encore) et la suite reprend. Réglage « Après un clip refait », activé par défaut. Illimité Dreamina : avertissement au lancement, et choix entre un son, la page devant, ou les deux quand une scène attend ton clic.",
   "date": "2026-12-18"
 }
