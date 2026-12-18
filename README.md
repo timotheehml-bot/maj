@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.93** (18/12/2026)
+Dernière version : **4.9.95** (18/12/2026)
 
-> Quand la file de génération vidéo de Grok est pleine (« queue is full, try again in a minute »), FruitRadar attend tout seul (1, 2, 3… minutes) puis relance la scène dans une conversation neuve, sans compter d'échec. Pause seulement si la file reste pleine plus de 30 minutes.
+> Nouveau montage : coupes nettes dans un même lieu, transition sobre (fondu au noir, mélange, glissement) quand on change de lieu ou de moment, 1 ou 2 effets aux moments forts, choisis par Claude dans tout le catalogue gratuit de CapCut. Plus aucun flash. Nouveau réglage « Transitions à ne plus utiliser ». Grok : si Grok répond par du texte au lieu de lancer la vidéo, la scène est relancée avec le modèle Expert.
 
-## [⬇ Télécharger FruitRadar 4.9.93](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.95](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,7 Mo.
 

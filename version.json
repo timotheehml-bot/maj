@@ -1,8 +1,8 @@
 {
-  "version": "4.9.93",
+  "version": "4.9.95",
   "zip": "FruitRadar.zip",
-  "sha256": "b86e0775f02a90964cf66a6bb9f9322c035f462979631b0ff0a614701bab3d35",
-  "taille": 1753830,
-  "notes": "Quand la file de génération vidéo de Grok est pleine (« queue is full, try again in a minute »), FruitRadar attend tout seul (1, 2, 3… minutes) puis relance la scène dans une conversation neuve, sans compter d'échec. Pause seulement si la file reste pleine plus de 30 minutes.",
+  "sha256": "3c01a40613c8c38c043b13dc0ff1e6fab13f0e64d51c290b44714c11fea4bd32",
+  "taille": 1769175,
+  "notes": "Nouveau montage : coupes nettes dans un même lieu, transition sobre (fondu au noir, mélange, glissement) quand on change de lieu ou de moment, 1 ou 2 effets aux moments forts, choisis par Claude dans tout le catalogue gratuit de CapCut. Plus aucun flash. Nouveau réglage « Transitions à ne plus utiliser ». Grok : si Grok répond par du texte au lieu de lancer la vidéo, la scène est relancée avec le modèle Expert.",
   "date": "2026-12-18"
 }
