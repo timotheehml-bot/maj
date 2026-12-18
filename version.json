@@ -1,8 +1,8 @@
 {
-  "version": "4.9.95",
+  "version": "4.9.96",
   "zip": "FruitRadar.zip",
-  "sha256": "3c01a40613c8c38c043b13dc0ff1e6fab13f0e64d51c290b44714c11fea4bd32",
-  "taille": 1769175,
-  "notes": "Nouveau montage : coupes nettes dans un même lieu, transition sobre (fondu au noir, mélange, glissement) quand on change de lieu ou de moment, 1 ou 2 effets aux moments forts, choisis par Claude dans tout le catalogue gratuit de CapCut. Plus aucun flash. Nouveau réglage « Transitions à ne plus utiliser ». Grok : si Grok répond par du texte au lieu de lancer la vidéo, la scène est relancée avec le modèle Expert.",
+  "sha256": "ad53a849de2b6d1cd1e58280b485b199830985d722245eaedfe023c9265d8239",
+  "taille": 1775234,
+  "notes": "Guide Dreamina dans Connexions et au lancement : prix des forfaits, crédits par seconde (Seedance 2.5 et HappyWan, en 480p, 720p et 1080p), nombre de vidéos par mois, l'offre Ultra conseillée pour faire beaucoup de vidéos, la qualité de chaque modèle et le mode d'emploi. Dreamina en anglais est maintenant reconnu. Pendant l'illimité, HappyWan et le 1080p passent directement en crédits.",
   "date": "2026-12-18"
 }

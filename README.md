@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.95** (18/12/2026)
+Dernière version : **4.9.96** (18/12/2026)
 
-> Nouveau montage : coupes nettes dans un même lieu, transition sobre (fondu au noir, mélange, glissement) quand on change de lieu ou de moment, 1 ou 2 effets aux moments forts, choisis par Claude dans tout le catalogue gratuit de CapCut. Plus aucun flash. Nouveau réglage « Transitions à ne plus utiliser ». Grok : si Grok répond par du texte au lieu de lancer la vidéo, la scène est relancée avec le modèle Expert.
+> Guide Dreamina dans Connexions et au lancement : prix des forfaits, crédits par seconde (Seedance 2.5 et HappyWan, en 480p, 720p et 1080p), nombre de vidéos par mois, l'offre Ultra conseillée pour faire beaucoup de vidéos, la qualité de chaque modèle et le mode d'emploi. Dreamina en anglais est maintenant reconnu. Pendant l'illimité, HappyWan et le 1080p passent directement en crédits.
 
-## [⬇ Télécharger FruitRadar 4.9.95](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.96](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,7 Mo.
 
