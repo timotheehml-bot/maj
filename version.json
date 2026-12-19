@@ -1,8 +1,8 @@
 {
-  "version": "4.9.100",
+  "version": "4.9.101",
   "zip": "FruitRadar.zip",
-  "sha256": "825064375b3565a2a2f4132c6090535837f91b8a0300d90998d2edf4c31fe947",
-  "taille": 1790124,
-  "notes": "Grok : quand il répond « file de génération pleine » ou « trop de générations en même temps », FruitRadar ne croit plus que ton quota est épuisé. Il attend quelques minutes sans lancer d'autre scène, puis relance tout seul la scène en modèle « Auto », plus léger. Ton modèle (Expert compris) est repris pour les scènes suivantes ; à la 2e file pleine d'une vidéo, le reste part en « Auto ».",
+  "sha256": "9723e031f636513e9991a93a49a52c627453b1951ff28ec25e7ded5fc1a25f93",
+  "taille": 1792647,
+  "notes": "Répliques coupées : FruitRadar refuse maintenant un dialogue trop long pour la durée du clip (1 ou 2 mots de trop : Claude les retire ; davantage : la scène passe à 10 s). Clip refait : ta remarque part chez Claude, qui réécrit le prompt de la scène, et l'écran de choix montre ta remarque, ce que Claude a changé, le prompt avant et après, et dit clairement quel clip part au montage. Garder l'ancien clip remet aussi son prompt.",
   "date": "2026-12-19"
 }

@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.100** (19/12/2026)
+Dernière version : **4.9.101** (19/12/2026)
 
-> Grok : quand il répond « file de génération pleine » ou « trop de générations en même temps », FruitRadar ne croit plus que ton quota est épuisé. Il attend quelques minutes sans lancer d'autre scène, puis relance tout seul la scène en modèle « Auto », plus léger. Ton modèle (Expert compris) est repris pour les scènes suivantes ; à la 2e file pleine d'une vidéo, le reste part en « Auto ».
+> Répliques coupées : FruitRadar refuse maintenant un dialogue trop long pour la durée du clip (1 ou 2 mots de trop : Claude les retire ; davantage : la scène passe à 10 s). Clip refait : ta remarque part chez Claude, qui réécrit le prompt de la scène, et l'écran de choix montre ta remarque, ce que Claude a changé, le prompt avant et après, et dit clairement quel clip part au montage. Garder l'ancien clip remet aussi son prompt.
 
-## [⬇ Télécharger FruitRadar 4.9.100](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.101](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,7 Mo.
 
