@@ -1,8 +1,8 @@
 {
-  "version": "4.9.101",
+  "version": "4.9.106",
   "zip": "FruitRadar.zip",
-  "sha256": "9723e031f636513e9991a93a49a52c627453b1951ff28ec25e7ded5fc1a25f93",
-  "taille": 1792647,
-  "notes": "Répliques coupées : FruitRadar refuse maintenant un dialogue trop long pour la durée du clip (1 ou 2 mots de trop : Claude les retire ; davantage : la scène passe à 10 s). Clip refait : ta remarque part chez Claude, qui réécrit le prompt de la scène, et l'écran de choix montre ta remarque, ce que Claude a changé, le prompt avant et après, et dit clairement quel clip part au montage. Garder l'ancien clip remet aussi son prompt.",
+  "sha256": "b736d64d3de6cb6e7c5b8b778b966e237728a6672d2169466cc30fc2da3c9603",
+  "taille": 1798527,
+  "notes": "Dreamina : Seedance 2.6 par défaut (réglage pour revenir à la 2.5), clips en 720p. FruitRadar détecte tout seul l'illimité de Dreamina : option « Illimité Dreamina » à la création d'une vidéo Seedance, bandeau d'avertissement, et un son réservé quand c'est à toi de cliquer sur « Générer ». La page Dreamina reste devant jusqu'au lancement. Une fenêtre d'avertissement de Dreamina n'est plus prise pour un échec. Prompts Seedance et HappyWan plus riches (émotions, décor, caméra, sons). Mot fort masqué avec Seedance et HappyWan.",
   "date": "2026-12-19"
 }

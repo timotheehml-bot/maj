@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.101** (19/12/2026)
+Dernière version : **4.9.106** (19/12/2026)
 
-> Répliques coupées : FruitRadar refuse maintenant un dialogue trop long pour la durée du clip (1 ou 2 mots de trop : Claude les retire ; davantage : la scène passe à 10 s). Clip refait : ta remarque part chez Claude, qui réécrit le prompt de la scène, et l'écran de choix montre ta remarque, ce que Claude a changé, le prompt avant et après, et dit clairement quel clip part au montage. Garder l'ancien clip remet aussi son prompt.
+> Dreamina : Seedance 2.6 par défaut (réglage pour revenir à la 2.5), clips en 720p. FruitRadar détecte tout seul l'illimité de Dreamina : option « Illimité Dreamina » à la création d'une vidéo Seedance, bandeau d'avertissement, et un son réservé quand c'est à toi de cliquer sur « Générer ». La page Dreamina reste devant jusqu'au lancement. Une fenêtre d'avertissement de Dreamina n'est plus prise pour un échec. Prompts Seedance et HappyWan plus riches (émotions, décor, caméra, sons). Mot fort masqué avec Seedance et HappyWan.
 
-## [⬇ Télécharger FruitRadar 4.9.101](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.106](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,7 Mo.
 
