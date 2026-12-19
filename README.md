@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.111** (19/12/2026)
+Dernière version : **4.9.112** (19/12/2026)
 
-> Refaire un clip avec une remarque : sur une vidéo en cours, ta remarque n'arrivait pas à Claude ; elle part maintenant, et il réécrit bien le prompt. Dreamina : l'illimité est attendu avant tout lancement (plus de clip payé en crédits par erreur), une génération lancée avant une pause est retrouvée dans tes sessions, un clip importé débloque la suite. Si ChatGPT n'a plus de quota d'images et que la vidéo est en Seedance ou HappyWan, les images passent sur Dreamina (GPT Image 2.6) ; sans illimité, FruitRadar te demande avant de dépenser des crédits.
+> Nouvel onglet Réglages → Dreamina : tous les réglages Seedance, HappyWan, illimité et images au même endroit, en une ligne chacun. Si ChatGPT n'a plus de quota d'images sur une vidéo Seedance ou HappyWan, FruitRadar lit l'heure de son retour et te demande, sur la fiche, si les images continuent sur Dreamina en attendant ; elles repassent ensuite sur ChatGPT. L'illimité de Dreamina est attendu jusqu'à 45 secondes avant de s'arrêter, et FruitRadar ne remet plus la fenêtre devant sans raison.
 
-## [⬇ Télécharger FruitRadar 4.9.111](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.112](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,7 Mo.
 
