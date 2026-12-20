@@ -1,8 +1,8 @@
 {
-  "version": "4.9.112",
+  "version": "4.9.120",
   "zip": "FruitRadar.zip",
-  "sha256": "e416393ef5529edf80c1621bb27d9a336235ca0647d052bbd96c942c8663fe2b",
-  "taille": 1806363,
-  "notes": "Nouvel onglet Réglages → Dreamina : tous les réglages Seedance, HappyWan, illimité et images au même endroit, en une ligne chacun. Si ChatGPT n'a plus de quota d'images sur une vidéo Seedance ou HappyWan, FruitRadar lit l'heure de son retour et te demande, sur la fiche, si les images continuent sur Dreamina en attendant ; elles repassent ensuite sur ChatGPT. L'illimité de Dreamina est attendu jusqu'à 45 secondes avant de s'arrêter, et FruitRadar ne remet plus la fenêtre devant sans raison.",
-  "date": "2026-12-19"
+  "sha256": "89fd365c2e250feb3ba30a39d7838e30a43a8628ac7b0a3b6a8c5ab31957f112",
+  "taille": 1810664,
+  "notes": "Avec Seedance : le son de la vidéo est monté tout seul à +12 dB dans TikTok Studio, en même temps que la musique, parce que les voix de Seedance sortent basses. En illimité Dreamina, une seule génération à la fois : le clip suivant ne part qu'une fois le précédent récupéré. Plus de son d'erreur quand FruitRadar rattrape tout seul un essai raté : il ne sonne plus que lorsqu'il a vraiment besoin de toi.",
+  "date": "2026-12-20"
 }
