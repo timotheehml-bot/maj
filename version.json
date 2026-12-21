@@ -1,8 +1,8 @@
 {
-  "version": "4.9.138",
+  "version": "4.9.139",
   "zip": "FruitRadar.zip",
-  "sha256": "6f68e94adceb19a93c0101385e5f346a6dfce1770ffef8ab487600612bd15622",
-  "taille": 1825236,
-  "notes": "Nouveau : le Studio de Rudy (AI Cash Factory), utilisé avec son accord. Avec Seedance, en « Mon idée » ou « Reproduire », FruitRadar enchaîne toutes ses étapes : 3 histoires (il garde la plus forte), plan, planches, lieux, images de scène, puis des clips écrits d'après les images. Ses 18 styles de personnages arrivent dans le choix du style. Aussi : « Recommencer de zéro » garde tes choix, plus de son d'erreur quand FruitRadar te pose une simple question, et une lecture plus solide des réponses de Claude.",
+  "sha256": "08c2e3425b1cedcc70b785d89032d83924e8e4886566ab5c837d1f8896bd4ef7",
+  "taille": 1825819,
+  "notes": "Dreamina : quand l'interrupteur « En illimité » tarde à s'afficher, FruitRadar met la page Dreamina devant et attend jusqu'à 1 min 40, au lieu de se mettre en pause. Depuis la 4.9.138 : le Studio de Rudy (AI Cash Factory), utilisé avec son accord. Avec Seedance, en « Mon idée » ou « Reproduire », FruitRadar enchaîne ses étapes (3 histoires dont il garde la plus forte, plan, planches, lieux, images, puis clips écrits d'après les images), et ses 18 styles de personnages arrivent dans le choix du style.",
   "date": "2026-12-21"
 }

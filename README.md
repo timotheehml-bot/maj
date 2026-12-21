@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.138** (21/12/2026)
+Dernière version : **4.9.139** (21/12/2026)
 
-> Nouveau : le Studio de Rudy (AI Cash Factory), utilisé avec son accord. Avec Seedance, en « Mon idée » ou « Reproduire », FruitRadar enchaîne toutes ses étapes : 3 histoires (il garde la plus forte), plan, planches, lieux, images de scène, puis des clips écrits d'après les images. Ses 18 styles de personnages arrivent dans le choix du style. Aussi : « Recommencer de zéro » garde tes choix, plus de son d'erreur quand FruitRadar te pose une simple question, et une lecture plus solide des réponses de Claude.
+> Dreamina : quand l'interrupteur « En illimité » tarde à s'afficher, FruitRadar met la page Dreamina devant et attend jusqu'à 1 min 40, au lieu de se mettre en pause. Depuis la 4.9.138 : le Studio de Rudy (AI Cash Factory), utilisé avec son accord. Avec Seedance, en « Mon idée » ou « Reproduire », FruitRadar enchaîne ses étapes (3 histoires dont il garde la plus forte, plan, planches, lieux, images, puis clips écrits d'après les images), et ses 18 styles de personnages arrivent dans le choix du style.
 
-## [⬇ Télécharger FruitRadar 4.9.138](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.139](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,8 Mo.
 
