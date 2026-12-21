@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.141** (21/12/2026)
+Dernière version : **4.9.142** (21/12/2026)
 
-> Avec Seedance, le choix des personnages ne montre plus que les 18 styles du Studio ; avec Grok, seulement les styles classiques. Avant chaque clip ou image sur Dreamina, FruitRadar relit le format (9:16), la résolution, le mode et la qualité, et les remet s'ils ont bougé. Si l'interrupteur « En illimité » tarde à s'afficher, il met la page Dreamina devant et attend jusqu'à 1 min 40. Depuis la 4.9.138 : le Studio de Rudy (AI Cash Factory), utilisé avec son accord, enchaîne toutes ses étapes avec Seedance en « Mon idée » ou « Reproduire ».
+> Correctif du Studio : quand une vidéo reprenait après une pause, l'étape des prompts vidéo envoyait à Claude des consignes vides (« undefined »). Elle recharge maintenant le Studio, et FruitRadar n'envoie plus jamais une consigne incomplète. Rappel des dernières versions : avec Seedance, seulement les 18 styles du Studio ; avec Grok, les styles classiques ; format, résolution et qualité relus avant chaque clip ou image Dreamina ; attente de l'interrupteur « En illimité » jusqu'à 1 min 40.
 
-## [⬇ Télécharger FruitRadar 4.9.141](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.142](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,8 Mo.
 
