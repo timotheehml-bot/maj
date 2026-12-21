@@ -1,8 +1,8 @@
 {
-  "version": "4.9.139",
+  "version": "4.9.141",
   "zip": "FruitRadar.zip",
-  "sha256": "08c2e3425b1cedcc70b785d89032d83924e8e4886566ab5c837d1f8896bd4ef7",
-  "taille": 1825819,
-  "notes": "Dreamina : quand l'interrupteur « En illimité » tarde à s'afficher, FruitRadar met la page Dreamina devant et attend jusqu'à 1 min 40, au lieu de se mettre en pause. Depuis la 4.9.138 : le Studio de Rudy (AI Cash Factory), utilisé avec son accord. Avec Seedance, en « Mon idée » ou « Reproduire », FruitRadar enchaîne ses étapes (3 histoires dont il garde la plus forte, plan, planches, lieux, images, puis clips écrits d'après les images), et ses 18 styles de personnages arrivent dans le choix du style.",
+  "sha256": "891a34e75f3aa9480b008dd43bd9a1f05fa778128e2650bf6e7f28525e6087a7",
+  "taille": 1827010,
+  "notes": "Avec Seedance, le choix des personnages ne montre plus que les 18 styles du Studio ; avec Grok, seulement les styles classiques. Avant chaque clip ou image sur Dreamina, FruitRadar relit le format (9:16), la résolution, le mode et la qualité, et les remet s'ils ont bougé. Si l'interrupteur « En illimité » tarde à s'afficher, il met la page Dreamina devant et attend jusqu'à 1 min 40. Depuis la 4.9.138 : le Studio de Rudy (AI Cash Factory), utilisé avec son accord, enchaîne toutes ses étapes avec Seedance en « Mon idée » ou « Reproduire ».",
   "date": "2026-12-21"
 }
