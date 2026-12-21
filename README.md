@@ -1,12 +1,12 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.120** (20/12/2026)
+Dernière version : **4.9.138** (21/12/2026)
 
-> Avec Seedance : le son de la vidéo est monté tout seul à +12 dB dans TikTok Studio, en même temps que la musique, parce que les voix de Seedance sortent basses. En illimité Dreamina, une seule génération à la fois : le clip suivant ne part qu'une fois le précédent récupéré. Plus de son d'erreur quand FruitRadar rattrape tout seul un essai raté : il ne sonne plus que lorsqu'il a vraiment besoin de toi.
+> Nouveau : le Studio de Rudy (AI Cash Factory), utilisé avec son accord. Avec Seedance, en « Mon idée » ou « Reproduire », FruitRadar enchaîne toutes ses étapes : 3 histoires (il garde la plus forte), plan, planches, lieux, images de scène, puis des clips écrits d'après les images. Ses 18 styles de personnages arrivent dans le choix du style. Aussi : « Recommencer de zéro » garde tes choix, plus de son d'erreur quand FruitRadar te pose une simple question, et une lecture plus solide des réponses de Claude.
 
-## [⬇ Télécharger FruitRadar 4.9.120](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.138](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
-Fichier zip, 1,7 Mo.
+Fichier zip, 1,8 Mo.
 
 ## Installer la mise à jour (2 minutes)
 
