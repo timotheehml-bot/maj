@@ -1,12 +1,12 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.142** (21/12/2026)
+Dernière version : **4.9.143** (22/12/2026)
 
-> Correctif du Studio : quand une vidéo reprenait après une pause, l'étape des prompts vidéo envoyait à Claude des consignes vides (« undefined »). Elle recharge maintenant le Studio, et FruitRadar n'envoie plus jamais une consigne incomplète. Rappel des dernières versions : avec Seedance, seulement les 18 styles du Studio ; avec Grok, les styles classiques ; format, résolution et qualité relus avant chaque clip ou image Dreamina ; attente de l'interrupteur « En illimité » jusqu'à 1 min 40.
+> Description TikTok : elle commence maintenant par « Partie 1 — » (ou « Partie 2 — » pour une suite), avec #partie1 (ou #partie2) en premier hashtag. En mode Reproduire, les hashtags de la vidéo d'origine sont repris (5 hashtags au plus). Claude écrit un vrai hook : une phrase courte qui donne envie de savoir la suite, sans dévoiler la fin.
 
-## [⬇ Télécharger FruitRadar 4.9.142](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.143](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
-Fichier zip, 1,8 Mo.
+Fichier zip, 1,7 Mo.
 
 ## Installer la mise à jour (2 minutes)
 

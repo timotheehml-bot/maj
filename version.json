@@ -1,8 +1,8 @@
 {
-  "version": "4.9.142",
+  "version": "4.9.143",
   "zip": "FruitRadar.zip",
-  "sha256": "94e1271505e11f02356af2a69b1a1175e4c962bb983e1c99240ff078f4b2d8dd",
-  "taille": 1827317,
-  "notes": "Correctif du Studio : quand une vidéo reprenait après une pause, l'étape des prompts vidéo envoyait à Claude des consignes vides (« undefined »). Elle recharge maintenant le Studio, et FruitRadar n'envoie plus jamais une consigne incomplète. Rappel des dernières versions : avec Seedance, seulement les 18 styles du Studio ; avec Grok, les styles classiques ; format, résolution et qualité relus avant chaque clip ou image Dreamina ; attente de l'interrupteur « En illimité » jusqu'à 1 min 40.",
-  "date": "2026-12-21"
+  "sha256": "572b1ed883122ce6fba3e3ab0bc230b48100b3a00f97724d42fc49047692ee8c",
+  "taille": 1829232,
+  "notes": "Description TikTok : elle commence maintenant par « Partie 1 — » (ou « Partie 2 — » pour une suite), avec #partie1 (ou #partie2) en premier hashtag. En mode Reproduire, les hashtags de la vidéo d'origine sont repris (5 hashtags au plus). Claude écrit un vrai hook : une phrase courte qui donne envie de savoir la suite, sans dévoiler la fin.",
+  "date": "2026-12-22"
 }
