@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.143** (22/12/2026)
+Dernière version : **4.9.145** (23/12/2026)
 
-> Description TikTok : elle commence maintenant par « Partie 1 — » (ou « Partie 2 — » pour une suite), avec #partie1 (ou #partie2) en premier hashtag. En mode Reproduire, les hashtags de la vidéo d'origine sont repris (5 hashtags au plus). Claude écrit un vrai hook : une phrase courte qui donne envie de savoir la suite, sans dévoiler la fin.
+> Claude a changé sa page et FruitRadar ne trouvait plus ses réponses (« la réponse de Claude n'est pas le JSON demandé »). C'est réparé, même quand la fenêtre des sites est cachée derrière une autre : FruitRadar recharge la page pour lire la réponse et, si ça ne suffit pas, passe la fenêtre devant quelques secondes. Une demande du Studio déjà partie n'est plus renvoyée pour rien : il cherche d'abord la réponse dans la conversation. Une vidéo est en pause à cause de ça ? Mets à jour, puis clique sur Reprendre.
 
-## [⬇ Télécharger FruitRadar 4.9.143](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.145](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,7 Mo.
 
