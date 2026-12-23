@@ -1,12 +1,12 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.146** (23/12/2026)
+Dernière version : **4.9.148** (23/12/2026)
 
-> « Reproduire » avec le Studio reproduit de nouveau ta vidéo. Claude propose 3 histoires : la version fidèle et deux histoires différentes. FruitRadar prenait celle que Claude jugeait la plus forte, donc parfois une histoire sans rapport ; il prend maintenant toujours la version fidèle. Une vidéo est partie sur une mauvaise histoire ? Mets à jour, puis clique sur « Recommencer » sur sa fiche (les images et les clips déjà faits pour elle sont effacés). « Mon idée » ne change pas.
+> Dreamina : FruitRadar ne se met plus en pause quand un clip ou une image est dans la file d'attente. Il la voit, l'écrit dans le journal, attend son tour sans limite de temps, puis récupère le résultat. Après une pause, il retrouve le clip déjà lancé au lieu de bloquer. Une vidéo est en pause à cause de ça ? Mets à jour, puis clique sur Reprendre.
 
-## [⬇ Télécharger FruitRadar 4.9.146](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.148](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
-Fichier zip, 1,7 Mo.
+Fichier zip, 1,8 Mo.
 
 ## Installer la mise à jour (2 minutes)
 

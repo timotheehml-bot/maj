@@ -1,8 +1,8 @@
 {
-  "version": "4.9.146",
+  "version": "4.9.148",
   "zip": "FruitRadar.zip",
-  "sha256": "7f3e5b613c8dbdb698f2339db61ded03a75e5d95132cedc11bf83c5a69590765",
-  "taille": 1834329,
-  "notes": "« Reproduire » avec le Studio reproduit de nouveau ta vidéo. Claude propose 3 histoires : la version fidèle et deux histoires différentes. FruitRadar prenait celle que Claude jugeait la plus forte, donc parfois une histoire sans rapport ; il prend maintenant toujours la version fidèle. Une vidéo est partie sur une mauvaise histoire ? Mets à jour, puis clique sur « Recommencer » sur sa fiche (les images et les clips déjà faits pour elle sont effacés). « Mon idée » ne change pas.",
+  "sha256": "a4945c528bae13347e615dd00dec074a5438ee34694ea968ad1f95a5abd1d330",
+  "taille": 1837774,
+  "notes": "Dreamina : FruitRadar ne se met plus en pause quand un clip ou une image est dans la file d'attente. Il la voit, l'écrit dans le journal, attend son tour sans limite de temps, puis récupère le résultat. Après une pause, il retrouve le clip déjà lancé au lieu de bloquer. Une vidéo est en pause à cause de ça ? Mets à jour, puis clique sur Reprendre.",
   "date": "2026-12-23"
 }
