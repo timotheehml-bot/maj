@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.145** (23/12/2026)
+Dernière version : **4.9.146** (23/12/2026)
 
-> Claude a changé sa page et FruitRadar ne trouvait plus ses réponses (« la réponse de Claude n'est pas le JSON demandé »). C'est réparé, même quand la fenêtre des sites est cachée derrière une autre : FruitRadar recharge la page pour lire la réponse et, si ça ne suffit pas, passe la fenêtre devant quelques secondes. Une demande du Studio déjà partie n'est plus renvoyée pour rien : il cherche d'abord la réponse dans la conversation. Une vidéo est en pause à cause de ça ? Mets à jour, puis clique sur Reprendre.
+> « Reproduire » avec le Studio reproduit de nouveau ta vidéo. Claude propose 3 histoires : la version fidèle et deux histoires différentes. FruitRadar prenait celle que Claude jugeait la plus forte, donc parfois une histoire sans rapport ; il prend maintenant toujours la version fidèle. Une vidéo est partie sur une mauvaise histoire ? Mets à jour, puis clique sur « Recommencer » sur sa fiche (les images et les clips déjà faits pour elle sont effacés). « Mon idée » ne change pas.
 
-## [⬇ Télécharger FruitRadar 4.9.145](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.146](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,7 Mo.
 

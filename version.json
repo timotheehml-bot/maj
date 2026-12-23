@@ -1,8 +1,8 @@
 {
-  "version": "4.9.145",
+  "version": "4.9.146",
   "zip": "FruitRadar.zip",
-  "sha256": "c9a82245f6abaa0592615b140f24437e14cae25c900751619b24187ff5d345c4",
-  "taille": 1834188,
-  "notes": "Claude a changé sa page et FruitRadar ne trouvait plus ses réponses (« la réponse de Claude n'est pas le JSON demandé »). C'est réparé, même quand la fenêtre des sites est cachée derrière une autre : FruitRadar recharge la page pour lire la réponse et, si ça ne suffit pas, passe la fenêtre devant quelques secondes. Une demande du Studio déjà partie n'est plus renvoyée pour rien : il cherche d'abord la réponse dans la conversation. Une vidéo est en pause à cause de ça ? Mets à jour, puis clique sur Reprendre.",
+  "sha256": "7f3e5b613c8dbdb698f2339db61ded03a75e5d95132cedc11bf83c5a69590765",
+  "taille": 1834329,
+  "notes": "« Reproduire » avec le Studio reproduit de nouveau ta vidéo. Claude propose 3 histoires : la version fidèle et deux histoires différentes. FruitRadar prenait celle que Claude jugeait la plus forte, donc parfois une histoire sans rapport ; il prend maintenant toujours la version fidèle. Une vidéo est partie sur une mauvaise histoire ? Mets à jour, puis clique sur « Recommencer » sur sa fiche (les images et les clips déjà faits pour elle sont effacés). « Mon idée » ne change pas.",
   "date": "2026-12-23"
 }
