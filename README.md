@@ -1,12 +1,12 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.150** (24/12/2026)
+Dernière version : **4.9.152** (24/12/2026)
 
-> HappyWan : FruitRadar ne se met plus en pause en attendant l'interrupteur « En illimité », qui n'existe pas avec HappyWan (ni en 1080p) : les clips partent en crédits, comme prévu. Nouveau bouton sur la fiche d'une vidéo Seedance : « Continuer sans illimité » (ce qui reste est payé en crédits, le prix est affiché avant) et « Continuer avec illimité » pour revenir en arrière. Quand Dreamina ne montre pas l'interrupteur, c'est ce bouton qui débloque la vidéo.
+> Studio (Seedance, HappyWan) : Claude choisit maintenant les transitions et la vitesse de chaque scène, et FruitRadar les applique dans CapCut, selon tes choix « Transitions » et « Rythme de la vidéo » au lancement. HappyWan passe toujours par le Studio. Fiche d'une vidéo : description TikTok à imposer, hashtags d'un clic, titre et consignes pour la miniature. TikTok Studio : la préparation ne recommence plus quand la miniature était bien posée. Radar : durée et curseur dans le lecteur des cartes, et la liste ne bouge plus pendant une lecture.
 
-## [⬇ Télécharger FruitRadar 4.9.150](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.152](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
-Fichier zip, 1,8 Mo.
+Fichier zip, 1,9 Mo.
 
 ## Installer la mise à jour (2 minutes)
 

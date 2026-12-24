@@ -1,8 +1,8 @@
 {
-  "version": "4.9.150",
+  "version": "4.9.152",
   "zip": "FruitRadar.zip",
-  "sha256": "f2d315c5090bc36573ac75c43e942c568f136b166bb0d79687f662bb52b877b9",
-  "taille": 1840600,
-  "notes": "HappyWan : FruitRadar ne se met plus en pause en attendant l'interrupteur « En illimité », qui n'existe pas avec HappyWan (ni en 1080p) : les clips partent en crédits, comme prévu. Nouveau bouton sur la fiche d'une vidéo Seedance : « Continuer sans illimité » (ce qui reste est payé en crédits, le prix est affiché avant) et « Continuer avec illimité » pour revenir en arrière. Quand Dreamina ne montre pas l'interrupteur, c'est ce bouton qui débloque la vidéo.",
+  "sha256": "6b155b98fab7406b8a9bb5ce912d6e162074417217c79f05cdb25ee6cd1dea5c",
+  "taille": 1862948,
+  "notes": "Studio (Seedance, HappyWan) : Claude choisit maintenant les transitions et la vitesse de chaque scène, et FruitRadar les applique dans CapCut, selon tes choix « Transitions » et « Rythme de la vidéo » au lancement. HappyWan passe toujours par le Studio. Fiche d'une vidéo : description TikTok à imposer, hashtags d'un clic, titre et consignes pour la miniature. TikTok Studio : la préparation ne recommence plus quand la miniature était bien posée. Radar : durée et curseur dans le lecteur des cartes, et la liste ne bouge plus pendant une lecture.",
   "date": "2026-12-24"
 }
