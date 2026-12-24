@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.148** (23/12/2026)
+Dernière version : **4.9.150** (24/12/2026)
 
-> Dreamina : FruitRadar ne se met plus en pause quand un clip ou une image est dans la file d'attente. Il la voit, l'écrit dans le journal, attend son tour sans limite de temps, puis récupère le résultat. Après une pause, il retrouve le clip déjà lancé au lieu de bloquer. Une vidéo est en pause à cause de ça ? Mets à jour, puis clique sur Reprendre.
+> HappyWan : FruitRadar ne se met plus en pause en attendant l'interrupteur « En illimité », qui n'existe pas avec HappyWan (ni en 1080p) : les clips partent en crédits, comme prévu. Nouveau bouton sur la fiche d'une vidéo Seedance : « Continuer sans illimité » (ce qui reste est payé en crédits, le prix est affiché avant) et « Continuer avec illimité » pour revenir en arrière. Quand Dreamina ne montre pas l'interrupteur, c'est ce bouton qui débloque la vidéo.
 
-## [⬇ Télécharger FruitRadar 4.9.148](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.150](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,8 Mo.
 
