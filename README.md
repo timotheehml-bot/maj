@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.152** (24/12/2026)
+Dernière version : **4.9.154** (26/12/2026)
 
-> Studio (Seedance, HappyWan) : Claude choisit maintenant les transitions et la vitesse de chaque scène, et FruitRadar les applique dans CapCut, selon tes choix « Transitions » et « Rythme de la vidéo » au lancement. HappyWan passe toujours par le Studio. Fiche d'une vidéo : description TikTok à imposer, hashtags d'un clic, titre et consignes pour la miniature. TikTok Studio : la préparation ne recommence plus quand la miniature était bien posée. Radar : durée et curseur dans le lecteur des cartes, et la liste ne bouge plus pendant une lecture.
+> Miniatures : le repère « PARTIE N » n'est plus dans un rond, il est collé sous le titre, dans un bandeau ; nouveau style « Titre de série » (gros lettrage en relief, personnage en grand). Studio : « Reproduire » avec « 10 idées similaires » te propose 10 histoires proches, tu choisis, puis le Studio enchaîne ses étapes ; avec Seedance ou HappyWan, les modes que le Studio ne fait pas ne sont plus proposés. Dreamina : la barre d'étapes, les connexions et les textes nomment Seedance ou HappyWan. Corrigé : la fenêtre de lancement ne s'ouvrait pas après un test de connexion Dreamina échoué.
 
-## [⬇ Télécharger FruitRadar 4.9.152](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.154](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,9 Mo.
 

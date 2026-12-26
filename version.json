@@ -1,8 +1,8 @@
 {
-  "version": "4.9.152",
+  "version": "4.9.154",
   "zip": "FruitRadar.zip",
-  "sha256": "6b155b98fab7406b8a9bb5ce912d6e162074417217c79f05cdb25ee6cd1dea5c",
-  "taille": 1862948,
-  "notes": "Studio (Seedance, HappyWan) : Claude choisit maintenant les transitions et la vitesse de chaque scène, et FruitRadar les applique dans CapCut, selon tes choix « Transitions » et « Rythme de la vidéo » au lancement. HappyWan passe toujours par le Studio. Fiche d'une vidéo : description TikTok à imposer, hashtags d'un clic, titre et consignes pour la miniature. TikTok Studio : la préparation ne recommence plus quand la miniature était bien posée. Radar : durée et curseur dans le lecteur des cartes, et la liste ne bouge plus pendant une lecture.",
-  "date": "2026-12-24"
+  "sha256": "aee6364d71a2f93d44a6e88df8f8cc0aafb3df732cd616d001bf6b3c8cd9a45c",
+  "taille": 1867294,
+  "notes": "Miniatures : le repère « PARTIE N » n'est plus dans un rond, il est collé sous le titre, dans un bandeau ; nouveau style « Titre de série » (gros lettrage en relief, personnage en grand). Studio : « Reproduire » avec « 10 idées similaires » te propose 10 histoires proches, tu choisis, puis le Studio enchaîne ses étapes ; avec Seedance ou HappyWan, les modes que le Studio ne fait pas ne sont plus proposés. Dreamina : la barre d'étapes, les connexions et les textes nomment Seedance ou HappyWan. Corrigé : la fenêtre de lancement ne s'ouvrait pas après un test de connexion Dreamina échoué.",
+  "date": "2026-12-26"
 }
