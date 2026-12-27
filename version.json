@@ -1,8 +1,8 @@
 {
-  "version": "4.9.154",
+  "version": "4.9.155",
   "zip": "FruitRadar.zip",
-  "sha256": "aee6364d71a2f93d44a6e88df8f8cc0aafb3df732cd616d001bf6b3c8cd9a45c",
-  "taille": 1867294,
-  "notes": "Miniatures : le repère « PARTIE N » n'est plus dans un rond, il est collé sous le titre, dans un bandeau ; nouveau style « Titre de série » (gros lettrage en relief, personnage en grand). Studio : « Reproduire » avec « 10 idées similaires » te propose 10 histoires proches, tu choisis, puis le Studio enchaîne ses étapes ; avec Seedance ou HappyWan, les modes que le Studio ne fait pas ne sont plus proposés. Dreamina : la barre d'étapes, les connexions et les textes nomment Seedance ou HappyWan. Corrigé : la fenêtre de lancement ne s'ouvrait pas après un test de connexion Dreamina échoué.",
-  "date": "2026-12-26"
+  "sha256": "57b7a8743db872611d6dde536686b837f9c6c40ca1a7f3b34e4897ae0ea22673",
+  "taille": 1870751,
+  "notes": "Son : dans TikTok Studio, le volume des vidéos Seedance et HappyWan est monté de +12 dB, même quand aucun son TikTok n'est ajouté (interrupteur dans les Réglages). Fiche : nouveau volet « Réglages de cette vidéo » (clips Seedance, HappyWan ou Grok, illimité ou crédits, transitions, rythme, son…), rappelé aussi dans le journal au lancement. Radar : quand la liste est réduite (un compte, « Suivies », une recherche), c'est écrit au-dessus avec un bouton « Tout réafficher », et les autres comptes restent listés. Scan environ un tiers plus rapide.",
+  "date": "2026-12-27"
 }

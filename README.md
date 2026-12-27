@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.154** (26/12/2026)
+Dernière version : **4.9.155** (27/12/2026)
 
-> Miniatures : le repère « PARTIE N » n'est plus dans un rond, il est collé sous le titre, dans un bandeau ; nouveau style « Titre de série » (gros lettrage en relief, personnage en grand). Studio : « Reproduire » avec « 10 idées similaires » te propose 10 histoires proches, tu choisis, puis le Studio enchaîne ses étapes ; avec Seedance ou HappyWan, les modes que le Studio ne fait pas ne sont plus proposés. Dreamina : la barre d'étapes, les connexions et les textes nomment Seedance ou HappyWan. Corrigé : la fenêtre de lancement ne s'ouvrait pas après un test de connexion Dreamina échoué.
+> Son : dans TikTok Studio, le volume des vidéos Seedance et HappyWan est monté de +12 dB, même quand aucun son TikTok n'est ajouté (interrupteur dans les Réglages). Fiche : nouveau volet « Réglages de cette vidéo » (clips Seedance, HappyWan ou Grok, illimité ou crédits, transitions, rythme, son…), rappelé aussi dans le journal au lancement. Radar : quand la liste est réduite (un compte, « Suivies », une recherche), c'est écrit au-dessus avec un bouton « Tout réafficher », et les autres comptes restent listés. Scan environ un tiers plus rapide.
 
-## [⬇ Télécharger FruitRadar 4.9.154](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.155](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,9 Mo.
 
