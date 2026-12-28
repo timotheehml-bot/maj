@@ -1,8 +1,8 @@
 {
-  "version": "4.9.155",
+  "version": "4.9.156",
   "zip": "FruitRadar.zip",
-  "sha256": "57b7a8743db872611d6dde536686b837f9c6c40ca1a7f3b34e4897ae0ea22673",
-  "taille": 1870751,
-  "notes": "Son : dans TikTok Studio, le volume des vidéos Seedance et HappyWan est monté de +12 dB, même quand aucun son TikTok n'est ajouté (interrupteur dans les Réglages). Fiche : nouveau volet « Réglages de cette vidéo » (clips Seedance, HappyWan ou Grok, illimité ou crédits, transitions, rythme, son…), rappelé aussi dans le journal au lancement. Radar : quand la liste est réduite (un compte, « Suivies », une recherche), c'est écrit au-dessus avec un bouton « Tout réafficher », et les autres comptes restent listés. Scan environ un tiers plus rapide.",
-  "date": "2026-12-27"
+  "sha256": "3619ed47bc0d6024d3422302d379e6059354d1df865928b146225f9700aecbef",
+  "taille": 1866766,
+  "notes": "Reprise d'une vidéo après avoir éteint le PC : une scène déjà envoyée à Grok mais restée sans clip (génération coupée par l'arrêt) est renvoyée toute seule dans une conversation neuve, sans erreur ni pause ; si le clip de la veille existe, il est repris tel quel. Réglages : « Dynamisme maximum » est retiré, avec la consigne qu'il ajoutait à la demande faite à Claude et le contrôle qui lui renvoyait les scènes jugées trop lentes.",
+  "date": "2026-12-28"
 }
