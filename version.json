@@ -1,8 +1,8 @@
 {
-  "version": "4.9.157",
+  "version": "4.9.158",
   "zip": "FruitRadar.zip",
-  "sha256": "f73d27dc8bff962fa00135a2b8bb8e3df10550133af1c5f5d72a98e680bb906f",
-  "taille": 1869368,
-  "notes": "Correctif important : en 4.9.156, les vidéos faites avec le Metaprompt V6 ou V7 (clips Grok) se mettaient en pause à l'étape « Package (Claude) » avec une erreur. C'est réparé : installe cette version, puis clique sur « Reprendre », la vidéo repart du package déjà écrit. Le reste de la 4.9.156 est gardé : reprise d'une vidéo après avoir éteint le PC, et réglage « Dynamisme maximum » retiré.",
+  "sha256": "4d1a97d96d9076628ee9d2d80b4f595882109af0a423e9ac3210428b7c506765",
+  "taille": 1874222,
+  "notes": "Grok Bot : quand le message de règles ne partait pas (« bouton d'envoi du Bot indisponible »), FruitRadar passait par le chat à chaque vidéo. L'envoi est maintenant retenté de plusieurs façons avant de changer de route. Nouveau : sur une vidéo en pause, « Signaler l'erreur » remplace « Copier le diagnostic » et envoie le journal au créateur en un clic, après une confirmation qui dit ce qui part. Metaprompt V7 : les scènes de 15 secondes sont contrôlées à 45-65 mots, comme l'écrit le métaprompt, pour éviter des répliques coupées.",
   "date": "2026-12-29"
 }

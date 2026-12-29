@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.157** (29/12/2026)
+Dernière version : **4.9.158** (29/12/2026)
 
-> Correctif important : en 4.9.156, les vidéos faites avec le Metaprompt V6 ou V7 (clips Grok) se mettaient en pause à l'étape « Package (Claude) » avec une erreur. C'est réparé : installe cette version, puis clique sur « Reprendre », la vidéo repart du package déjà écrit. Le reste de la 4.9.156 est gardé : reprise d'une vidéo après avoir éteint le PC, et réglage « Dynamisme maximum » retiré.
+> Grok Bot : quand le message de règles ne partait pas (« bouton d'envoi du Bot indisponible »), FruitRadar passait par le chat à chaque vidéo. L'envoi est maintenant retenté de plusieurs façons avant de changer de route. Nouveau : sur une vidéo en pause, « Signaler l'erreur » remplace « Copier le diagnostic » et envoie le journal au créateur en un clic, après une confirmation qui dit ce qui part. Metaprompt V7 : les scènes de 15 secondes sont contrôlées à 45-65 mots, comme l'écrit le métaprompt, pour éviter des répliques coupées.
 
-## [⬇ Télécharger FruitRadar 4.9.157](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.158](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,9 Mo.
 
