@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.156** (28/12/2026)
+Dernière version : **4.9.157** (29/12/2026)
 
-> Reprise d'une vidéo après avoir éteint le PC : une scène déjà envoyée à Grok mais restée sans clip (génération coupée par l'arrêt) est renvoyée toute seule dans une conversation neuve, sans erreur ni pause ; si le clip de la veille existe, il est repris tel quel. Réglages : « Dynamisme maximum » est retiré, avec la consigne qu'il ajoutait à la demande faite à Claude et le contrôle qui lui renvoyait les scènes jugées trop lentes.
+> Correctif important : en 4.9.156, les vidéos faites avec le Metaprompt V6 ou V7 (clips Grok) se mettaient en pause à l'étape « Package (Claude) » avec une erreur. C'est réparé : installe cette version, puis clique sur « Reprendre », la vidéo repart du package déjà écrit. Le reste de la 4.9.156 est gardé : reprise d'une vidéo après avoir éteint le PC, et réglage « Dynamisme maximum » retiré.
 
-## [⬇ Télécharger FruitRadar 4.9.156](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.157](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,9 Mo.
 

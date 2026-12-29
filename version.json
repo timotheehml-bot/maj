@@ -1,8 +1,8 @@
 {
-  "version": "4.9.156",
+  "version": "4.9.157",
   "zip": "FruitRadar.zip",
-  "sha256": "3619ed47bc0d6024d3422302d379e6059354d1df865928b146225f9700aecbef",
-  "taille": 1866766,
-  "notes": "Reprise d'une vidéo après avoir éteint le PC : une scène déjà envoyée à Grok mais restée sans clip (génération coupée par l'arrêt) est renvoyée toute seule dans une conversation neuve, sans erreur ni pause ; si le clip de la veille existe, il est repris tel quel. Réglages : « Dynamisme maximum » est retiré, avec la consigne qu'il ajoutait à la demande faite à Claude et le contrôle qui lui renvoyait les scènes jugées trop lentes.",
-  "date": "2026-12-28"
+  "sha256": "f73d27dc8bff962fa00135a2b8bb8e3df10550133af1c5f5d72a98e680bb906f",
+  "taille": 1869368,
+  "notes": "Correctif important : en 4.9.156, les vidéos faites avec le Metaprompt V6 ou V7 (clips Grok) se mettaient en pause à l'étape « Package (Claude) » avec une erreur. C'est réparé : installe cette version, puis clique sur « Reprendre », la vidéo repart du package déjà écrit. Le reste de la 4.9.156 est gardé : reprise d'une vidéo après avoir éteint le PC, et réglage « Dynamisme maximum » retiré.",
+  "date": "2026-12-29"
 }
