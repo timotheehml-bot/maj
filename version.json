@@ -1,8 +1,8 @@
 {
-  "version": "4.9.158",
+  "version": "4.9.159",
   "zip": "FruitRadar.zip",
-  "sha256": "4d1a97d96d9076628ee9d2d80b4f595882109af0a423e9ac3210428b7c506765",
-  "taille": 1874222,
-  "notes": "Grok Bot : quand le message de règles ne partait pas (« bouton d'envoi du Bot indisponible »), FruitRadar passait par le chat à chaque vidéo. L'envoi est maintenant retenté de plusieurs façons avant de changer de route. Nouveau : sur une vidéo en pause, « Signaler l'erreur » remplace « Copier le diagnostic » et envoie le journal au créateur en un clic, après une confirmation qui dit ce qui part. Metaprompt V7 : les scènes de 15 secondes sont contrôlées à 45-65 mots, comme l'écrit le métaprompt, pour éviter des répliques coupées.",
-  "date": "2026-12-29"
+  "sha256": "07964f9c9c2c7cccb8542bf7b9ebc8e440939e243002158969ab8b349fe4f4a6",
+  "taille": 1879284,
+  "notes": "Grok Bot : l'image jointe est maintenant reconnue comme chargée (plus de « téléversement pas terminé au bout de 90 s »). Si FruitRadar n'arrive pas à lire le fil de ton Bot, il s'arrête tout de suite avec un message clair, sans renvoyer les règles ni envoyer de scène pour rien : clique alors sur « Signaler l'erreur » (le rapport contient maintenant la forme de la page du Bot) et choisis « Chat » pour continuer ta vidéo. « Bots masqués » n'est plus pris pour un Bot. Le journal dit ce qui a été vérifié à chaque scène envoyée au Bot.",
+  "date": "2026-12-30"
 }

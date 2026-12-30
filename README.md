@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.158** (29/12/2026)
+Dernière version : **4.9.159** (30/12/2026)
 
-> Grok Bot : quand le message de règles ne partait pas (« bouton d'envoi du Bot indisponible »), FruitRadar passait par le chat à chaque vidéo. L'envoi est maintenant retenté de plusieurs façons avant de changer de route. Nouveau : sur une vidéo en pause, « Signaler l'erreur » remplace « Copier le diagnostic » et envoie le journal au créateur en un clic, après une confirmation qui dit ce qui part. Metaprompt V7 : les scènes de 15 secondes sont contrôlées à 45-65 mots, comme l'écrit le métaprompt, pour éviter des répliques coupées.
+> Grok Bot : l'image jointe est maintenant reconnue comme chargée (plus de « téléversement pas terminé au bout de 90 s »). Si FruitRadar n'arrive pas à lire le fil de ton Bot, il s'arrête tout de suite avec un message clair, sans renvoyer les règles ni envoyer de scène pour rien : clique alors sur « Signaler l'erreur » (le rapport contient maintenant la forme de la page du Bot) et choisis « Chat » pour continuer ta vidéo. « Bots masqués » n'est plus pris pour un Bot. Le journal dit ce qui a été vérifié à chaque scène envoyée au Bot.
 
-## [⬇ Télécharger FruitRadar 4.9.158](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.159](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,9 Mo.
 
