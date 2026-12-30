@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.159** (30/12/2026)
+Dernière version : **4.9.160** (30/12/2026)
 
-> Grok Bot : l'image jointe est maintenant reconnue comme chargée (plus de « téléversement pas terminé au bout de 90 s »). Si FruitRadar n'arrive pas à lire le fil de ton Bot, il s'arrête tout de suite avec un message clair, sans renvoyer les règles ni envoyer de scène pour rien : clique alors sur « Signaler l'erreur » (le rapport contient maintenant la forme de la page du Bot) et choisis « Chat » pour continuer ta vidéo. « Bots masqués » n'est plus pris pour un Bot. Le journal dit ce qui a été vérifié à chaque scène envoyée au Bot.
+> Grok Bot : FruitRadar relit le fil de ton Bot sur la page actuelle de Grok. Elle avait changé : les réponses du Bot n'étaient plus vues, d'où « le Bot ne répond pas », puis le passage au chat. L'image jointe est reconnue aussi quand Grok la pose au-dessus de la zone de saisie. Si le Bot livre une scène mais que FruitRadar n'y trouve pas la vidéo, la scène n'est plus renvoyée (aucune génération gâchée) : FruitRadar s'arrête, clique alors sur « Signaler l'erreur ».
 
-## [⬇ Télécharger FruitRadar 4.9.159](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.160](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,9 Mo.
 

@@ -1,8 +1,8 @@
 {
-  "version": "4.9.159",
+  "version": "4.9.160",
   "zip": "FruitRadar.zip",
-  "sha256": "07964f9c9c2c7cccb8542bf7b9ebc8e440939e243002158969ab8b349fe4f4a6",
-  "taille": 1879284,
-  "notes": "Grok Bot : l'image jointe est maintenant reconnue comme chargée (plus de « téléversement pas terminé au bout de 90 s »). Si FruitRadar n'arrive pas à lire le fil de ton Bot, il s'arrête tout de suite avec un message clair, sans renvoyer les règles ni envoyer de scène pour rien : clique alors sur « Signaler l'erreur » (le rapport contient maintenant la forme de la page du Bot) et choisis « Chat » pour continuer ta vidéo. « Bots masqués » n'est plus pris pour un Bot. Le journal dit ce qui a été vérifié à chaque scène envoyée au Bot.",
+  "sha256": "2373f9e4ec3c0b401f6758d3bc1edd5f155c3f6fd71c1b4d4c791c1b3510675e",
+  "taille": 1881350,
+  "notes": "Grok Bot : FruitRadar relit le fil de ton Bot sur la page actuelle de Grok. Elle avait changé : les réponses du Bot n'étaient plus vues, d'où « le Bot ne répond pas », puis le passage au chat. L'image jointe est reconnue aussi quand Grok la pose au-dessus de la zone de saisie. Si le Bot livre une scène mais que FruitRadar n'y trouve pas la vidéo, la scène n'est plus renvoyée (aucune génération gâchée) : FruitRadar s'arrête, clique alors sur « Signaler l'erreur ».",
   "date": "2026-12-30"
 }
