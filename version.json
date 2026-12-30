@@ -1,8 +1,8 @@
 {
-  "version": "4.9.160",
+  "version": "4.9.161",
   "zip": "FruitRadar.zip",
-  "sha256": "2373f9e4ec3c0b401f6758d3bc1edd5f155c3f6fd71c1b4d4c791c1b3510675e",
-  "taille": 1881350,
-  "notes": "Grok Bot : FruitRadar relit le fil de ton Bot sur la page actuelle de Grok. Elle avait changé : les réponses du Bot n'étaient plus vues, d'où « le Bot ne répond pas », puis le passage au chat. L'image jointe est reconnue aussi quand Grok la pose au-dessus de la zone de saisie. Si le Bot livre une scène mais que FruitRadar n'y trouve pas la vidéo, la scène n'est plus renvoyée (aucune génération gâchée) : FruitRadar s'arrête, clique alors sur « Signaler l'erreur ».",
+  "sha256": "6d8ad10e8dd3271ebfc6a1b68f508d06588200f4fbdf214ad3f11d5b8e615f4e",
+  "taille": 1882741,
+  "notes": "Grok Bot : le clip d'une scène envoyée avec son image n'était pas récupéré, et la scène suivante ne partait pas (FruitRadar se trompait d'un cran sur le numéro du message et attendait une réponse qui n'existait pas). C'est corrigé, et une scène déjà envoyée retrouve son clip sans être régénérée : clique sur « Continuer ». Après un rechargement de la page du Bot, une image jointe devenue « plus disponible » est reposée tout de suite. Une scène n'est plus renvoyée au Bot quand sa vidéo est déjà dans la réponse.",
   "date": "2026-12-30"
 }
