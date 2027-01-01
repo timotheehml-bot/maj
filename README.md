@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.161** (30/12/2026)
+Dernière version : **4.9.166** (02/01/2027)
 
-> Grok Bot : le clip d'une scène envoyée avec son image n'était pas récupéré, et la scène suivante ne partait pas (FruitRadar se trompait d'un cran sur le numéro du message et attendait une réponse qui n'existait pas). C'est corrigé, et une scène déjà envoyée retrouve son clip sans être régénérée : clique sur « Continuer ». Après un rechargement de la page du Bot, une image jointe devenue « plus disponible » est reposée tout de suite. Une scène n'est plus renvoyée au Bot quand sa vidéo est déjà dans la réponse.
+> Grok : une vérification « es-tu humain » ne bloque plus la vidéo en boucle. FruitRadar recharge la page de Grok (rien n'est relancé) et, si elle est toujours là, te dit quoi faire. Un compte Grok sans Bot passe directement par le chat, sans cliquer sur « Créer un bot ». « Clips faits par » explique la différence entre Grok Bot et Chat (/video), avec le conseil à suivre quand les voix sont bizarres. Avec Seedance ou HappyWan, « Faire la suite » d'une vidéo du Studio est maintenant écrite par le Studio : mêmes personnages, mêmes lieux, même style.
 
-## [⬇ Télécharger FruitRadar 4.9.161](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.166](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,9 Mo.
 
