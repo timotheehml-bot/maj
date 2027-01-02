@@ -1,10 +1,10 @@
 # FruitRadar · mise à jour
 
-Dernière version : **4.9.166** (02/01/2027)
+Dernière version : **4.9.167** (02/01/2027)
 
-> Grok : une vérification « es-tu humain » ne bloque plus la vidéo en boucle. FruitRadar recharge la page de Grok (rien n'est relancé) et, si elle est toujours là, te dit quoi faire. Un compte Grok sans Bot passe directement par le chat, sans cliquer sur « Créer un bot ». « Clips faits par » explique la différence entre Grok Bot et Chat (/video), avec le conseil à suivre quand les voix sont bizarres. Avec Seedance ou HappyWan, « Faire la suite » d'une vidéo du Studio est maintenant écrite par le Studio : mêmes personnages, mêmes lieux, même style.
+> Suite écrite par le Studio (Seedance ou HappyWan) : une nouvelle planche part maintenant chez ChatGPT avec l'image de la partie précédente dont elle a besoin, au lieu d'être refusée (« il me manque l'image de référence »). Un personnage ou un lieu repris dont l'apparence change est redessiné avec son image d'avant en pièce jointe. Si une suite était en pause sur une planche, mets à jour puis clique sur Reprendre.
 
-## [⬇ Télécharger FruitRadar 4.9.166](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
+## [⬇ Télécharger FruitRadar 4.9.167](https://github.com/timotheehml-bot/maj/raw/main/FruitRadar.zip)
 
 Fichier zip, 1,9 Mo.
 

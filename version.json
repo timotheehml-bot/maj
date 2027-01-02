@@ -1,8 +1,8 @@
 {
-  "version": "4.9.166",
+  "version": "4.9.167",
   "zip": "FruitRadar.zip",
-  "sha256": "62fa04ed2e6d234c96f404ab84d73b9faa5273d72e5c0210092baf98bab97b08",
-  "taille": 1890865,
-  "notes": "Grok : une vérification « es-tu humain » ne bloque plus la vidéo en boucle. FruitRadar recharge la page de Grok (rien n'est relancé) et, si elle est toujours là, te dit quoi faire. Un compte Grok sans Bot passe directement par le chat, sans cliquer sur « Créer un bot ». « Clips faits par » explique la différence entre Grok Bot et Chat (/video), avec le conseil à suivre quand les voix sont bizarres. Avec Seedance ou HappyWan, « Faire la suite » d'une vidéo du Studio est maintenant écrite par le Studio : mêmes personnages, mêmes lieux, même style.",
+  "sha256": "b56bce1934f001807cc72005679bb28c42f7f8cf7a331d137b826aa4130c5e19",
+  "taille": 1893276,
+  "notes": "Suite écrite par le Studio (Seedance ou HappyWan) : une nouvelle planche part maintenant chez ChatGPT avec l'image de la partie précédente dont elle a besoin, au lieu d'être refusée (« il me manque l'image de référence »). Un personnage ou un lieu repris dont l'apparence change est redessiné avec son image d'avant en pièce jointe. Si une suite était en pause sur une planche, mets à jour puis clique sur Reprendre.",
   "date": "2027-01-02"
 }
